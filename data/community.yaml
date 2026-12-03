@@ -296,3 +296,15 @@ sections:
             - { labelKey: journeyStep2WhereLabel, valueKey: journeyStep3GccWhere }
             - { labelKey: journeyStep3WhoLabel, valueKey: journeyStep3GccWho }
             - { labelKey: journeyStep2LinkLabel, valueKey: journeyStep3GccLink, href: "https://gccare.au/" }
+
+        - id: libraries-tasmania
+          titleKey: journeyStep3LibrariesTitle
+          tags:
+            - { key: tagVolunteer, class: tag-type }
+            - { key: tagCommunity, class: tag-free }
+          textKey: journeyStep3LibrariesText
+          details:
+            - { labelKey: journeyStep2WhenLabel, valueKey: journeyStep3LibrariesWhen }
+            - { labelKey: journeyStep2WhereLabel, valueKey: journeyStep3LibrariesWhere }
+            - { labelKey: journeyStep3WhoLabel, valueKey: journeyStep3LibrariesWho }
+            - { labelKey: journeyStep2LinkLabel, valueKey: journeyStep3LibrariesLink, href: "https://libraries.tas.gov.au/" }

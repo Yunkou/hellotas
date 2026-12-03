@@ -798,7 +798,11 @@ journeyStep3RubricText: "发现 UTAS 及塔斯马尼亚各地的校园社团、�
 journeyStep3RubricLink: "campus.hellorubric.com — 塔斯马尼亚活动"
 journeyStep3MrcText: "为移民与国际学生提供安居支持、英语会话小组及塔斯马尼亚社区项目。"
 journeyStep3MrcLink: "mrctas.org.au"
-journeyStep3LibrariesText: "朗塞斯顿及塔斯马尼亚各乡镇的免费社区空间、学习区域、活动与学习项目。"
+journeyStep3LibrariesTitle: "塔斯马尼亚公共图书馆"
+journeyStep3LibrariesText: "塔斯马尼亚公共图书馆提供免费会员服务、学习空间、图书、数字资源、英语会话小组及社区活动。ICT学生还可以探索数字技术导师（Digital Mentor）和IT帮助台（IT Help Desk）等志愿服务机会，在帮助社区居民解决日常技术问题的同时，提升沟通、问题解决和客户服务能力。"
+journeyStep3LibrariesWhen: "各图书馆的开放时间和活动安排有所不同，请查询当地图书馆的具体信息。"
+journeyStep3LibrariesWhere: "遍布塔斯马尼亚的公共图书馆，包括霍巴特、Kingston、Glenorchy、Rosny、Launceston和Burnie。"
+journeyStep3LibrariesWho: "欢迎所有人参与。志愿服务机会取决于岗位空缺及相关申请条件。"
 journeyStep3LibrariesLink: "libraries.tas.gov.au"
 tagCommunity: "社区"
 

@@ -801,9 +801,13 @@ journeyStep3RubricText: "Discover campus clubs, societies and one-off events at 
 journeyStep3RubricLink: "campus.hellorubric.com — Tasmania events"
 journeyStep3MrcText: "Settlement support, English conversation groups and community programs for migrants and international students in Tasmania."
 journeyStep3MrcLink: "mrctas.org.au"
-journeyStep3LibrariesText: "Free community spaces, study areas, events and learning programs in Launceston and regional Tasmania."
+journeyStep3LibrariesTitle: "Libraries Tasmania"
+journeyStep3LibrariesText: "Libraries Tasmania offers free library membership, study spaces, books, digital resources, English conversation groups and community activities. ICT students can also explore volunteering opportunities such as Digital Mentor and IT Help Desk roles, helping community members with everyday technology while developing communication, problem-solving and customer service skills."
+journeyStep3LibrariesWhen: "Opening hours and activities vary by library. Check your local library for details."
+journeyStep3LibrariesWhere: "Public libraries across Tasmania, including Hobart, Kingston, Glenorchy, Rosny, Launceston and Burnie."
+journeyStep3LibrariesWho: "Everyone is welcome. Volunteering opportunities are subject to availability and eligibility requirements."
 journeyStep3LibrariesLink: "libraries.tas.gov.au"
-tagCommunity: "Community"
+tagCommunity: "COMMUNITY"
 
 # UTAS page (#77)
 utasTitle: "Discover UTAS Campus Life"

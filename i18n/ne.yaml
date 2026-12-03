@@ -823,7 +823,11 @@ journeyStep3RubricText: "UTAS र तस्मानियाभरका क्
 journeyStep3RubricLink: "campus.hellorubric.com — तस्मानिया कार्यक्रम"
 journeyStep3MrcText: "आप्रवासी र अन्तर्राष्ट्रिय विद्यार्थीहरूका लागि बसोबास सहयोग, अङ्ग्रेजी संवाद समूह र सामुदायिक कार्यक्रम।"
 journeyStep3MrcLink: "mrctas.org.au"
-journeyStep3LibrariesText: "लन्सेस्टन र क्षेत्रीय तस्मानियामा निःशुल्क सामुदायिक ठाउँ, अध्ययन क्षेत्र, कार्यक्रम र सिकाइका अवसर।"
+journeyStep3LibrariesTitle: "तस्मानियाका सार्वजनिक पुस्तकालयहरू"
+journeyStep3LibrariesText: "Libraries Tasmania ले निःशुल्क पुस्तकालय सदस्यता, अध्ययन गर्ने ठाउँ, पुस्तकहरू, डिजिटल स्रोतहरू, अंग्रेजी वार्तालाप समूह र सामुदायिक गतिविधिहरू प्रदान गर्दछ। ICT विद्यार्थीहरूले Digital Mentor र IT Help Desk जस्ता स्वयंसेवा अवसरहरू खोज्न सक्छन्। यसबाट समुदायका सदस्यहरूलाई दैनिक प्रविधि प्रयोगमा सहयोग गर्दै सञ्चार, समस्या समाधान र ग्राहक सेवा सीप विकास गर्न सकिन्छ।"
+journeyStep3LibrariesWhen: "खुल्ने समय र गतिविधिहरू पुस्तकालयअनुसार फरक हुन्छन्। थप जानकारीका लागि स्थानीय पुस्तकालयमा सम्पर्क गर्नुहोस्।"
+journeyStep3LibrariesWhere: "Hobart, Kingston, Glenorchy, Rosny, Launceston र Burnie सहित तस्मानियाभरिका सार्वजनिक पुस्तकालयहरू।"
+journeyStep3LibrariesWho: "सबैलाई स्वागत छ। स्वयंसेवा अवसरहरू उपलब्धता र योग्यता मापदण्डमा निर्भर हुन्छन्।"
 journeyStep3LibrariesLink: "libraries.tas.gov.au"
 tagCommunity: "समुदाय"
 
