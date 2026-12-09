@@ -43,16 +43,14 @@ class FakeFetcher:
 
 @pytest.fixture
 def site(tmp_path: Path) -> Path:
-    """A minimal copy of the site: hugo.toml, the real collector config, one upcoming and one archived event."""
+    """A minimal copy of the site: hugo.toml, the real collector config, and sample events (two upcoming, one archived).
+
+    The sample events are frozen copies under tests/fixtures/site, so editing or archiving the live
+    data files doesn't break the tests."""
     (tmp_path / "hugo.toml").write_text('baseURL = "https://example.org/"\n')
     (tmp_path / "collector").mkdir()
     shutil.copy(REPO / "collector" / "sources.yaml", tmp_path / "collector" / "sources.yaml")
-    happening = tmp_path / "data" / "happening"
-    happening.mkdir(parents=True)
-    shutil.copy(REPO / "data" / "happening" / "gdg-hobart-devfest-2026.yaml", happening)
-    shutil.copy(REPO / "data" / "happening" / "acs-get-a-job-in-data.yaml", happening)
-    archive = tmp_path / "data" / "events" / "2026"
-    archive.mkdir(parents=True)
-    shutil.copy(REPO / "data" / "events" / "2026" / "gdg-hobart-ai-agents.yaml", archive)
+    site_data = FIXTURES / "site" / "data"
+    shutil.copytree(site_data, tmp_path / "data")
     (tmp_path / "static" / "images" / "happening").mkdir(parents=True)
     return tmp_path
