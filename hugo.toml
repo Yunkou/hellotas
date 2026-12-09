@@ -33,6 +33,13 @@ timeout = "10m"
   author = "Luoyan Wei"
   defaultTheme = "light"
 
+  # Tawk.to live-chat widget for visitor feedback (issue #24). layouts/partials/tawkto.html adds the chat bubble in
+  # the bottom-right corner of every page, in all three languages, only when both IDs are set. Both IDs are public
+  # (they appear in the page source); leaving either one empty switches the widget off.
+  [params.tawkto]
+    propertyId = "6b18ffb64470e444014f5e15"
+    widgetId = "1k9cqdo9l"
+
 [params.homeInfoParams]
   Title = "ICT Futures in Tasmania"
   Content = "From Step 1 to the person you want to become."
