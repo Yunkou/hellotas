@@ -11,7 +11,7 @@
       </div>
       <div class="home-hero-media">
         {{- /* The first thing people see: not lazy, and marked as the photo to fetch first */ -}}
-        {{ $img := partial "img.html" (dict "src" "images/home/hero-tasict-awards-2026.jpg" "widths" (slice 480 760 1100)) }}
+        {{ $img := partial "img.html" (dict "src" "images/home/hero-tasict-awards-2026.jpg" "widths" (slice 480 760 1100 1500)) }}
         <img src="{{ $img.src }}" srcset="{{ $img.srcset }}" sizes="(max-width: 900px) 100vw, 520px" alt="{{ i18n "homeHeroImageAlt" }}" width="{{ $img.width }}" height="{{ $img.height }}" fetchpriority="high">
       </div>
     </div>
@@ -47,13 +47,13 @@
         <div class="home-feature-copy">
           <h2>{{ i18n "homeCampusTitle" }}</h2>
           <p>{{ i18n "homeCampusLead" }}</p>
-          <p class="home-feature-orgs">{{ printf (i18n "homeCampusOrgs") "https://programmingclub.com.au/" "https://www.utas.edu.au/about/colleges-and-schools/cose/engineering/motorsport-team" | safeHTML }}</p>
+          <p class="home-feature-orgs">{{ printf (i18n "homeCampusOrgs") "https://programmingclub.com.au/" ("utas/motorsport/" | relLangURL) "https://www.utas.edu.au/about/academic-structure/engineering/motorsport-team" | safeHTML }}</p>
           <div class="home-feature-actions">
             <a href="{{ "utas/" | relLangURL }}" class="home-feature-cta">{{ i18n "homeCampusCta" }}</a>
           </div>
         </div>
         <div class="home-feature-media">
-          {{ $img := partial "img.html" (dict "src" "images/home/section-utas-ict-booth.png" "widths" (slice 480 760 1100)) }}
+          {{ $img := partial "img.html" (dict "src" "images/home/section-utas-ict-booth.png" "widths" (slice 480 760 1100 1500)) }}
           <img src="{{ $img.src }}" srcset="{{ $img.srcset }}" sizes="auto, (max-width: 900px) 100vw, 704px" alt="{{ i18n "homeCampusImageAlt" }}" width="{{ $img.width }}" height="{{ $img.height }}" loading="lazy" decoding="async">
         </div>
       </div>
@@ -62,7 +62,7 @@
     <article class="home-feature home-feature--flip" id="tasmania-community">
       <div class="container home-feature-inner">
         <div class="home-feature-media">
-          {{ $img := partial "img.html" (dict "src" "images/home/section-community-workshop.png" "widths" (slice 480 760 1100)) }}
+          {{ $img := partial "img.html" (dict "src" "images/home/section-community-workshop.png" "widths" (slice 480 760 1100 1500)) }}
           <img src="{{ $img.src }}" srcset="{{ $img.srcset }}" sizes="auto, (max-width: 900px) 100vw, 704px" alt="{{ i18n "homeLocalImageAlt" }}" width="{{ $img.width }}" height="{{ $img.height }}" loading="lazy" decoding="async">
         </div>
         <div class="home-feature-copy">
@@ -87,7 +87,7 @@
           </div>
         </div>
         <div class="home-feature-media">
-          {{ $img := partial "img.html" (dict "src" "images/home/section-industry-event.png" "widths" (slice 480 760 1100)) }}
+          {{ $img := partial "img.html" (dict "src" "images/home/section-industry-event.png" "widths" (slice 480 760 1100 1500)) }}
           <img src="{{ $img.src }}" srcset="{{ $img.srcset }}" sizes="auto, (max-width: 900px) 100vw, 704px" alt="{{ i18n "homeIndustryImageAlt" }}" width="{{ $img.width }}" height="{{ $img.height }}" loading="lazy" decoding="async">
         </div>
       </div>

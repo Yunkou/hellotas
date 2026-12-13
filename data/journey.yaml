@@ -1,38 +1,45 @@
 step1:
   firstSteps:
-    - icon: "smartphone"
-      titleKey: journeyStep1First1Title
+    - titleKey: journeyStep1First1Title
       textKey: journeyStep1First1Text
       links:
         - { labelKey: journeyStep1LinkMovingGuide, href: "https://www.utas.edu.au/uni-life/moving" }
-    - icon: "house"
-      titleKey: journeyStep1First2Title
+    - titleKey: journeyStep1First2Title
       textKey: journeyStep1First2Text
       links:
         - { labelKey: journeyStep1LinkFindRoom, href: "#accommodation" }
-    - icon: "landmark"
-      titleKey: journeyStep1First3Title
+    - titleKey: journeyStep1First3Title
       textKey: journeyStep1First3Text
       links:
         - { label: CommBank, href: "https://www.commbank.com.au/moving-to-australia/study-in-australia.html" }
         - { labelKey: journeyStep1LinkHobartBranch, href: "https://www.commbank.com.au/personal/locate-us/tas/hobart/067000.html" }
-    - icon: "file-text"
-      titleKey: journeyStep1First4Title
+    - titleKey: journeyStep1FirstOshcTitle
+      textKey: journeyStep1FirstOshcText
+      links:
+        - { labelKey: journeyStep1LinkOshc, href: "https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm" }
+    - titleKey: journeyStep1First4Title
       textKey: journeyStep1First4Text
       links:
         - { labelKey: journeyStep1LinkAto, href: "https://www.ato.gov.au/individuals-and-families/tax-file-number/apply-for-a-tfn/foreign-passport-holders-permanent-migrants-and-temporary-visitors-tfn-application" }
-    - icon: "bus"
-      titleKey: journeyStep1First5Title
+    - titleKey: journeyStep1FirstOrientationTitle
+      textKey: journeyStep1FirstOrientationText
+      links:
+        - { labelKey: journeyStep1LinkOrientation, href: "https://www.utas.edu.au/study/starting-at-the-university/orientation-program" }
+    - titleKey: journeyStep1First5Title
       textKey: journeyStep1First5Text
       links:
         - { labelKey: journeyStep1LinkMetro, href: "https://www.metrotas.com.au/communication/blog/2026/free-bus-travel-2026/" }
-    - icon: "briefcase-business"
-      titleKey: journeyStep1First6Title
+    - titleKey: journeyStep1First6Title
       textKey: journeyStep1First6Text
       links:
         - { label: Seek, href: "https://www.seek.com.au/" }
         - { label: Indeed, href: "https://au.indeed.com/" }
         - { label: Jora, href: "https://au.jora.com/" }
+    - titleKey: journeyStep1FirstAdviserTitle
+      textKey: journeyStep1FirstAdviserText
+      links:
+        - { labelKey: journeyStep1LinkStudentGuide, href: "https://universitytasmania.sharepoint.com/sites/StudentPortal/SitePages/In.aspx#international-student-support" }
+        - { label: ISA@utas.edu.au, href: "mailto:ISA@utas.edu.au" }
   priorities:
     - image: images/journey/step-1/step-1-income-banner.jpg
       imagePosition: "50% 72%"
@@ -42,9 +49,9 @@ step1:
       tagClass: tag-free
       textKey: journeyStep1Priority1Text
       tips:
-        - { icon: "file-user", titleKey: journeyStep1IncomeResumeTitle, textKey: journeyStep1IncomeResumeText }
-        - { icon: "survival-income", titleKey: journeyStep1IncomeApplyTitle, textKey: journeyStep1IncomeApplyText }
-        - { icon: "delivery-work", titleKey: journeyStep1IncomeDeliveryTitle, textKey: journeyStep1IncomeDeliveryText }
+        - { titleKey: journeyStep1IncomeResumeTitle, textKey: journeyStep1IncomeResumeText }
+        - { titleKey: journeyStep1IncomeApplyTitle, textKey: journeyStep1IncomeApplyText }
+        - { titleKey: journeyStep1IncomeDeliveryTitle, textKey: journeyStep1IncomeDeliveryText }
       linksLabelKey: journeyStep1IncomeLinksLabel
       links:
         - { label: Seek, href: "https://www.seek.com.au/" }
@@ -63,9 +70,9 @@ step1:
       tagClass: tag-normal
       textKey: journeyStep1Priority2Text
       tips:
-        - { icon: "search", titleKey: journeyStep1HomeSearchTitle, textKey: journeyStep1HomeSearchText }
-        - { icon: "users", titleKey: journeyStep1HomeGroupsTitle, textKey: journeyStep1HomeGroupsText }
-        - { icon: "graduation-cap", titleKey: journeyStep1HomeAskTitle, textKey: journeyStep1HomeAskText }
+        - { titleKey: journeyStep1HomeSearchTitle, textKey: journeyStep1HomeSearchText }
+        - { titleKey: journeyStep1HomeGroupsTitle, textKey: journeyStep1HomeGroupsText }
+        - { titleKey: journeyStep1HomeAskTitle, textKey: journeyStep1HomeAskText }
       linksLabelKey: journeyStep1HomeLinksLabel
       links:
         - { label: Flatmates, href: "https://flatmates.com.au/" }
@@ -105,6 +112,7 @@ step1:
   checklist:
     - journeyStep1Checklist1
     - journeyStep1Checklist2
+    - journeyStep1ChecklistOshc
     - journeyStep1Checklist3
     - journeyStep1Checklist4
     - journeyStep1Checklist5

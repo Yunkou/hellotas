@@ -1,6 +1,6 @@
 title:
   en: "ICT Capstone Project Expo 2025 (Semester 1)"
-  zh: "ICT毕业项目展览会2025（第一学期）"
+  zh: "ICT毕业项目展示会2025（第一学期）"
   ne: "ICT क्यापस्टोन प्रोजेक्ट प्रदर्शनी 2025 (सेमेस्टर 1)"
 start: "2025-05-28T10:00:00+10:00"
 end: "2025-05-28T12:00:00+10:00"
@@ -18,8 +18,8 @@ eligibility:
 summary:
   en: "The first of the School's twice-yearly showcases revived Demo Day, with KIT300 capstone teams demonstrating apps, websites and games live to staff, alumni and industry."
   zh: "学院每年两次展示会的第一场，恢复了 Demo Day：KIT300 毕业项目团队向教职员、校友和行业人士现场演示应用、网站和游戏。"
-  ne: "विद्यालयको वर्षमा दुई पटक हुने शोकेसमध्ये पहिलोले Demo Day फर्कायो, जहाँ KIT300 क्यापस्टोन टोलीहरूले कर्मचारी, पूर्वविद्यार्थी र उद्योगसामु एप, वेबसाइट र गेमको प्रत्यक्ष डेमो दिए।"
-image: "/images/events/2025/ict-showcase-semester-1/ict-project-showcase-2025.jpg"
+  ne: "School of ICT को वर्षमा दुई पटक हुने शोकेसमध्ये पहिलोले Demo Day फर्कायो, जहाँ KIT300 क्यापस्टोन टोलीहरूले कर्मचारी, पूर्वविद्यार्थी र उद्योगसामु एप, वेबसाइट र गेमको प्रत्यक्ष डेमो दिए।"
+image: "/images/events/2025/ict-showcase-semester-1/utas-capstone-expo-2025.jpg"
 gallery:
   - "/images/events/2025/ict-showcase-semester-1/ict-project-showcase-2025-2.jpg"
   - "/images/events/2025/ict-showcase-semester-1/ict-project-showcase-2025-3.jpg"
@@ -27,6 +27,7 @@ gallery:
 about:
   en:
     - "The ICT Capstone Project Expo 2025 (Semester 1) was held on Wednesday 28 May 2025, from 10:00 AM to 12:00 PM, at the Studio Theatre, University Centre, University of Tasmania's Sandy Bay Campus in Hobart. Organised by Dr Lindsay Wells, the event marked the return of the School of ICT's Demo Day after more than a decade, providing an opportunity for students to showcase their work to university staff, alumni, and industry professionals."
+    - "According to the University of Tasmania, final-year Bachelor of ICT students presented to more than 200 members of Tasmania’s ICT industry and alumni. Eight capstone teams showed projects built with real industry clients, including a price tracker app, a game that teaches music theory to primary school children, an interactive Tasmanian climate data map and an AI system that detects roof faults. Dr Wells said: “We wanted to give students the opportunity to make those valuable connections with industry, both through undertaking these capstone projects alongside them, and by having the chance to share their final work at this Expo event.”"
     - "The expo featured live demonstrations from KIT300 Capstone Project teams, including student-developed mobile applications, websites, and games. Additional projects from KIT109 Games Fundamentals, KIT207 Games Design and Production, KIT305/KIT721 Mobile Application Development, KIT208 Virtual and Mixed Reality, and KIT307 Computer Graphics and Animation were also presented, highlighting the range of practical and creative work undertaken by ICT students."
     - "The exhibition showcased a variety of student projects, including SeaTalk, smart recycling systems, price-comparison websites, and creative games, as highlighted in a LinkedIn reflection by UTAS student Yu Wang. Yu Wang also shared a personal experience of presenting an application developed for the Mobile Application Development unit, reflecting progress in programming and practical application development."
     - "Visitors had opportunities to explore live demonstrations, interact with student developers, and learn about the ideas and technologies behind their projects. A digital event program also provided access to project posters, demonstration videos, and playable games, allowing attendees to engage with the students' work in different formats."
@@ -34,30 +35,36 @@ about:
     - "Following the successful event, the School of ICT announced plans for a second showcase in October 2025, with approximately twice as many projects expected to be featured."
     - "For UTAS ICT students, the ICT Capstone Project Expo 2025 provided a valuable opportunity to demonstrate practical skills, gain experience presenting technical projects, and engage with the local ICT community. It also highlighted the importance of teamwork, creativity, and applying classroom knowledge to practical software development challenges."
   zh:
-    - "ICT Capstone Project Expo 2025（第一学期）于 2025 年 5 月 28 日（星期三）上午 10:00 至中午 12:00 在霍巴特 University of Tasmania Sandy Bay 校区大学中心 Studio Theatre 举行。活动由 Lindsay Wells 博士组织，标志着 School of ICT 的 Demo Day 在停办十多年后重新举办，让学生向大学教职员、校友和业界人士展示自己的作品。"
+    - "ICT Capstone Project Expo 2025（第一学期）于 2025 年 5 月 28 日（星期三）上午 10:00 至中午 12:00 在霍巴特塔斯马尼亚大学 Sandy Bay 校区大学中心 Studio Theatre 举行。活动由 Lindsay Wells 博士组织，标志着 ICT 学院的 Demo Day 在停办十多年后重新举办，让学生向大学教职员、校友和业界人士展示自己的作品。"
+    - "据塔斯马尼亚大学介绍，ICT 学士最后一年的学生向 200 多位塔斯马尼亚 ICT 行业人士和校友展示了作品。八支毕业设计团队展示了与真实行业客户合作开发的项目，包括价格追踪应用、教小学生乐理的游戏、塔斯马尼亚气候数据互动地图，以及能检测屋顶故障的 AI 系统。Wells 博士说：“我们希望让学生有机会与行业建立宝贵的联系：既通过与行业一起完成这些毕业设计项目，也通过在这次展会上分享他们的最终成果。”"
     - "展会上，KIT300 毕业设计团队现场演示了学生开发的移动应用、网站和游戏。KIT109 游戏基础、KIT207 游戏设计与制作、KIT305/KIT721 移动应用开发、KIT208 虚拟与混合现实以及 KIT307 计算机图形与动画等课程的项目也一同展出，体现了 ICT 学生在实践和创意方面的广泛成果。"
-    - "正如 UTAS 学生 Yu Wang 在 LinkedIn 上回顾的那样，展出的学生项目十分多样，包括 SeaTalk、智能回收系统、比价网站和充满创意的游戏。Yu Wang 也分享了展示自己为移动应用开发课程制作的应用的经历，体现了他在编程和实际应用开发方面的进步。"
+    - "正如 UTAS 学生 Yu Wang 在 LinkedIn 上回顾的那样，展出的学生项目十分多样，包括 SeaTalk、智能回收系统、比价网站和充满创意的游戏。Yu Wang 也分享了展示自己为移动应用开发课程制作的应用的经历，体现了 Yu Wang 在编程和实际应用开发方面的进步。"
     - "参观者可以观看现场演示，与学生开发者交流，了解项目背后的想法和技术。活动还提供电子手册，收录项目海报、演示视频和可试玩的游戏，让大家以不同方式了解学生的作品。"
-    - "展会促进了在读学生、大学教职员、毕业生和行业代表之间的交流。校友回校参加，体现了 School of ICT 与毕业生群体之间持续的联系，也让学生有机会展示成果、锻炼职业沟通能力。"
-    - "活动取得成功后，School of ICT 宣布计划在 2025 年 10 月举办第二场展会，预计展出项目数量约为本次的两倍。"
+    - "展会促进了在读学生、大学教职员、毕业生和行业代表之间的交流。校友回校参加，体现了 ICT 学院与毕业生群体之间持续的联系，也让学生有机会展示成果、锻炼职业沟通能力。"
+    - "活动取得成功后，ICT 学院宣布计划在 2025 年 10 月举办第二场展会，预计展出项目数量约为本次的两倍。"
     - "对 UTAS ICT 学生来说，ICT Capstone Project Expo 2025 是展示实践能力、积累技术项目展示经验，并与本地 ICT 社区交流的宝贵机会。活动也说明了团队合作、创造力，以及把课堂知识用于解决实际软件开发问题的重要性。"
   ne:
-    - "ICT Capstone Project Expo 2025 (सेमेस्टर 1) बुधबार 28 मे 2025 मा बिहान 10:00 देखि मध्यान्ह 12:00 सम्म होबार्टमा University of Tasmania को Sandy Bay क्याम्पसको University Centre स्थित Studio Theatre मा सम्पन्न भयो। Dr Lindsay Wells ले आयोजना गरेको यो कार्यक्रमसँगै School of ICT को Demo Day एक दशकभन्दा बढी समयपछि फेरि सुरु भयो, जसले विद्यार्थीहरूलाई आफ्नो काम विश्वविद्यालयका कर्मचारी, पूर्व विद्यार्थी र उद्योगका पेसाकर्मीहरूलाई देखाउने अवसर दियो।"
+    - "ICT Capstone Project Expo 2025 (सेमेस्टर 1) बुधबार 28 मे 2025 मा बिहान 10:00 देखि मध्याह्न 12:00 सम्म होबार्टमा University of Tasmania को Sandy Bay क्याम्पसको University Centre स्थित Studio Theatre मा सम्पन्न भयो। Dr Lindsay Wells ले आयोजना गरेको यो कार्यक्रमसँगै School of ICT को Demo Day एक दशकभन्दा बढी समयपछि फेरि सुरु भयो, जसले विद्यार्थीहरूलाई आफ्नो काम विश्वविद्यालयका कर्मचारी, पूर्व विद्यार्थी र उद्योगका पेसाकर्मीहरूलाई देखाउने अवसर दियो।"
+    - "University of Tasmania का अनुसार, Bachelor of ICT का अन्तिम वर्षका विद्यार्थीहरूले तस्मानियाको ICT उद्योग र पूर्वविद्यार्थीका 200 भन्दा बढी सदस्यसामु आफ्नो काम प्रस्तुत गरे। आठ वटा capstone टोलीले वास्तविक उद्योग ग्राहकसँग बनाएका परियोजना देखाए, जसमा मूल्य ट्र्याक गर्ने एप, प्राथमिक विद्यालयका बालबालिकालाई सङ्गीत सिद्धान्त सिकाउने गेम, तस्मानियाको जलवायु डेटाको अन्तरक्रियात्मक नक्सा र छानाका खराबी पत्ता लगाउने AI प्रणाली थिए। डा. Wells ले भन्नुभयो: “हामी विद्यार्थीलाई उद्योगसँग ती बहुमूल्य सम्बन्ध बनाउने अवसर दिन चाहन्थ्यौं, उनीहरूसँगै यी capstone परियोजना गरेर पनि, र यस एक्स्पोमा आफ्नो अन्तिम काम देखाउने मौका दिएर पनि।”"
     - "एक्स्पोमा KIT300 Capstone Project टोलीहरूले विद्यार्थीले बनाएका मोबाइल एप, वेबसाइट र गेमहरूको प्रत्यक्ष प्रदर्शन गरे। KIT109 Games Fundamentals, KIT207 Games Design and Production, KIT305/KIT721 Mobile Application Development, KIT208 Virtual and Mixed Reality र KIT307 Computer Graphics and Animation का परियोजनाहरू पनि प्रस्तुत गरिए, जसले ICT विद्यार्थीहरूको व्यावहारिक र सिर्जनात्मक कामको दायरा देखायो।"
-    - "UTAS विद्यार्थी Yu Wang ले LinkedIn मा उल्लेख गरेझैं, प्रदर्शनीमा SeaTalk, स्मार्ट रिसाइक्लिङ प्रणाली, मूल्य तुलना गर्ने वेबसाइट र सिर्जनात्मक गेमहरूसहित विभिन्न विद्यार्थी परियोजनाहरू थिए। Yu Wang ले Mobile Application Development विषयका लागि बनाएको एप प्रस्तुत गरेको व्यक्तिगत अनुभव पनि बाँडे, जसले प्रोग्रामिङ र व्यावहारिक एप विकासमा उनको प्रगति देखायो।"
+    - "UTAS विद्यार्थी Yu Wang ले LinkedIn मा उल्लेख गरेझैं, प्रदर्शनीमा SeaTalk, स्मार्ट रिसाइक्लिङ प्रणाली, मूल्य तुलना गर्ने वेबसाइट र सिर्जनात्मक गेमहरूसहित विभिन्न विद्यार्थी परियोजनाहरू थिए। Yu Wang ले Mobile Application Development विषयका लागि बनाएको एप प्रस्तुत गरेको व्यक्तिगत अनुभव पनि बाँड्नुभयो, जसले प्रोग्रामिङ र व्यावहारिक एप विकासमा उहाँको प्रगति देखायो।"
     - "आगन्तुकहरूले प्रत्यक्ष प्रदर्शन हेर्ने, विद्यार्थी डेभलपरहरूसँग कुरा गर्ने र उनीहरूका परियोजनाका पछाडिका विचार र प्रविधिबारे जान्ने अवसर पाए। डिजिटल कार्यक्रम पुस्तिकामा परियोजनाका पोस्टर, प्रदर्शन भिडियो र खेल्न मिल्ने गेमहरू पनि थिए, जसले विद्यार्थीहरूको कामलाई फरक-फरक ढंगले हेर्न सम्भव बनायो।"
     - "एक्स्पोले हाल अध्ययनरत विद्यार्थी, विश्वविद्यालयका कर्मचारी, स्नातक र उद्योगका प्रतिनिधिबीच सम्बन्ध बढायो। पूर्व विद्यार्थीहरूको सहभागिताले School of ICT र यसका स्नातकहरूबीचको निरन्तर सम्बन्ध देखायो, र विद्यार्थीहरूलाई आफ्ना उपलब्धि प्रस्तुत गर्ने तथा पेसागत सञ्चार सीप विकास गर्ने अवसर दियो।"
     - "सफल कार्यक्रमपछि School of ICT ले अक्टोबर 2025 मा दोस्रो शोकेस गर्ने योजना घोषणा गर्‍यो, जसमा करिब दोब्बर परियोजनाहरू समावेश हुने अपेक्षा गरिएको थियो।"
     - "UTAS ICT विद्यार्थीहरूका लागि ICT Capstone Project Expo 2025 व्यावहारिक सीप देखाउने, प्राविधिक परियोजना प्रस्तुत गर्ने अनुभव लिने र स्थानीय ICT समुदायसँग जोडिने महत्त्वपूर्ण अवसर थियो। यसले टिमवर्क, सिर्जनशीलता र कक्षाको ज्ञानलाई व्यावहारिक सफ्टवेयर विकासका चुनौतीमा प्रयोग गर्नुको महत्त्व पनि देखायो।"
 student_voice:
   en: "It was inspiring to see so many amazing projects at the expo, including SeaTalk, smart recycling systems, price comparison sites, and creative games."
-  zh: "在展览会上看到这么多出色的项目令人鼓舞，包括SeaTalk、智能回收系统、价格比较网站和创意游戏。"
+  zh: "在展示会上看到这么多出色的项目令人鼓舞，包括SeaTalk、智能回收系统、价格比较网站和创意游戏。"
   ne: "प्रदर्शनीमा SeaTalk, स्मार्ट रिसाइकलिङ प्रणाली, मूल्य तुलना साइटहरू र सिर्जनशील खेलहरू लगायत यति धेरै शानदार प्रोजेक्टहरू देख्न प्रेरणादायी थियो।"
 student_role:
   en: "Yu Wang · Master of IT and Systems student"
   zh: "Yu Wang · 信息技术与系统硕士学生"
   ne: "Yu Wang · सूचना प्रविधि तथा प्रणाली स्नातकोत्तर विद्यार्थी"
 references:
+  - title: "University of Tasmania – ICT Students Showcase Real-World Skills"
+    url: "https://www.utas.edu.au/about/news-and-stories/articles/2025/ict-students-showcase-real-world-skills"
+  - title: "University of Tasmania – ICT Showcase 2025 Semester 1 (projects and posters)"
+    url: "https://www.utas.edu.au/about/academic-structure/information-and-communication-technology/industry-aligned-projects/showcase-events/ict-showcase-2025-semester-1"
   - title: "LinkedIn – Dr Lindsay Wells, ICT Project Expo Announcement"
     url: "https://www.linkedin.com/posts/lindsay-wells-24658b76_ive-been-working-hard-to-bring-back-the-share-7327841456260292623-FuAS/"
   - title: "LinkedIn – Dr Lindsay Wells, ICT Project Expo Reflection"
@@ -68,34 +75,34 @@ linkedin_posts:
   - name: "Lindsay Wells"
     role:
       en: "Lecturer, Games and Mobile Apps, University of Tasmania"
-      zh: "游戏与移动应用讲师，University of Tasmania"
+      zh: "游戏与移动应用讲师，塔斯马尼亚大学"
       ne: "गेम्स तथा मोबाइल एपका लेक्चरर, University of Tasmania"
     avatar: "/images/events/2025/ict-showcase-semester-1/linkedin-lindsay-wells-1-avatar.jpg"
     content:
       en: "Staff, students, alumni, and industry members are invited to join us to celebrate and share the work of our KIT300 Capstone Project teams. See live-demos of student-made mobile apps, websites, and games!"
-      zh: "邀请教职员工、学生、校友和行业成员加入我们，庆祝和分享我们KIT300毕业项目团队的工作成果。观看学生制作的移动应用、网站和游戏的现场演示!"
-      ne: "हाम्रा KIT300 क्यापस्टोन प्रोजेक्ट टोलीहरूको काम उद्घाटन र साझेदारी गर्न हामीसँग सामेल हुन कर्मचारीहरू, विद्यार्थीहरू, पूर्वविद्यार्थीहरू र उद्योगका सदस्यहरू आमन्त्रित छन्। विद्यार्थीहरूले बनाएका मोबाइल एप, वेबसाइट र खेलहरूका जीवन्त डेमो हेर्नुहोस्!"
+      zh: "邀请教职员工、学生、校友和行业成员加入我们，庆祝和分享我们KIT300毕业项目团队的工作成果。观看学生制作的移动应用、网站和游戏的现场演示！"
+      ne: "हाम्रा KIT300 क्यापस्टोन प्रोजेक्ट टोलीहरूको कामको उत्सव मनाउन र देखाउन हामीसँग सामेल हुन कर्मचारीहरू, विद्यार्थीहरू, पूर्वविद्यार्थीहरू र उद्योगका सदस्यहरू आमन्त्रित छन्। विद्यार्थीहरूले बनाएका मोबाइल एप, वेबसाइट र खेलहरूका जीवन्त डेमो हेर्नुहोस्!"
     summary:
       en: "Lindsay Wells announces the return of the School of ICT's Demo Day after more than a decade. Staff, students, alumni and industry are invited to see live demos of mobile apps, websites and games from the KIT300 capstone teams on Wednesday 28 May, 10am to noon, in the Studio Theatre at Sandy Bay. Entry is free, with Eventbrite registration for catering."
-      zh: "Lindsay Wells宣布，ICT学院时隔十多年重新举办“Demo Day”。教职员工、学生、校友和业界人士受邀于5月28日星期三上午10点至中午，在Sandy Bay校区Studio Theatre观看KIT300毕业设计团队的移动应用、网站和游戏现场演示。活动免费，需在Eventbrite登记以便准备餐饮。"
-      ne: "Lindsay Wells ले दस वर्षभन्दा बढी पछि School of ICT को Demo Day फर्किएको घोषणा गर्छन्। कर्मचारी, विद्यार्थी, पूर्वविद्यार्थी र उद्योगका व्यक्तिहरूलाई बुधबार 28 मे बिहान 10 बजेदेखि मध्याह्नसम्म Sandy Bay को Studio Theatre मा KIT300 क्याप्स्टोन टोलीहरूका मोबाइल एप, वेबसाइट र खेलहरूको प्रत्यक्ष प्रदर्शन हेर्न निम्तो दिइएको छ। प्रवेश निःशुल्क छ, खानाको व्यवस्थाका लागि Eventbrite मा दर्ता गर्नुपर्छ।"
+      zh: "Lindsay Wells宣布，ICT 学院时隔十多年重新举办“Demo Day”。教职员工、学生、校友和业界人士受邀于5月28日星期三上午10点至中午，在Sandy Bay校区Studio Theatre观看KIT300毕业设计团队的移动应用、网站和游戏现场演示。活动免费，需在Eventbrite登记以便准备餐饮。"
+      ne: "Lindsay Wells ले दस वर्षभन्दा बढी पछि School of ICT को Demo Day फर्किएको घोषणा गर्नुहुन्छ। कर्मचारी, विद्यार्थी, पूर्वविद्यार्थी र उद्योगका व्यक्तिहरूलाई बुधबार 28 मे बिहान 10 बजेदेखि मध्याह्नसम्म Sandy Bay को Studio Theatre मा KIT300 क्यापस्टोन टोलीहरूका मोबाइल एप, वेबसाइट र खेलहरूको प्रत्यक्ष प्रदर्शन हेर्न निम्तो दिइएको छ। प्रवेश निःशुल्क छ, खानाको व्यवस्थाका लागि Eventbrite मा दर्ता गर्नुपर्छ।"
     url: "https://www.linkedin.com/posts/lindsay-wells-24658b76_ive-been-working-hard-to-bring-back-the-share-7327841456260292623-FuAS/"
   - name: "Lindsay Wells"
     role:
       en: "Lecturer, Games and Mobile Apps, University of Tasmania"
-      zh: "游戏与移动应用讲师，University of Tasmania"
+      zh: "游戏与移动应用讲师，塔斯马尼亚大学"
       ne: "गेम्स तथा मोबाइल एपका लेक्चरर, University of Tasmania"
     avatar: "/images/events/2025/ict-showcase-semester-1/linkedin-lindsay-wells-2-avatar.jpg"
     images:
       - "/images/events/2025/ict-showcase-semester-1/linkedin-lindsay-wells-2-1.jpg"
     content:
       en: "Great success! Thanks to everyone who attended, and to the students who have done the School proud. So great to see so many familiar alumni faces come out to support us."
-      zh: "大获成功!感谢所有参加的人，感谢为学院争光的学生。很高兴看到这么多熟悉的校友面孔前来支持我们。"
-      ne: "ठूलो सफलता! उपस्थित हुनुहुने सबैलाई र विद्यालयको नाम उज्यालो पार्ने विद्यार्थीहरूलाई धन्यवाद। हामीलाई समर्थन गर्न आउनुभएका यति धेरै परिचित पूर्वविद्यार्थी अनुहारहरू देख्दा एकदम राम्रो लाग्यो।"
+      zh: "大获成功！感谢所有参加的人，感谢为学院争光的学生。很高兴看到这么多熟悉的校友面孔前来支持我们。"
+      ne: "ठूलो सफलता! उपस्थित हुनुहुने सबैलाई र School of ICT को नाम उज्यालो पार्ने विद्यार्थीहरूलाई धन्यवाद। हामीलाई समर्थन गर्न आउनुभएका यति धेरै परिचित पूर्वविद्यार्थी अनुहारहरू देख्दा एकदम राम्रो लाग्यो।"
     summary:
       en: "Lindsay Wells thanks everyone who came to the expo and the students who did the School proud, and notes how many alumni turned up. The next event in October will have twice as many projects; organisations that want to be a project client can contact Quan Bai, and feedback is welcome through a form."
       zh: "Lindsay Wells感谢所有到场的来宾和为学院争光的学生，并提到许多校友也来捧场。10月的下一场活动项目数量将翻倍；有意成为项目客户的机构可联系Quan Bai，也欢迎通过表单提供反馈。"
-      ne: "Lindsay Wells ले एक्स्पोमा आउनुहुने सबैलाई र विद्यालयको नाम राख्ने विद्यार्थीहरूलाई धन्यवाद दिन्छन्, र धेरै पूर्वविद्यार्थीहरू आएको उल्लेख गर्छन्। अक्टोबरको अर्को कार्यक्रममा दोब्बर प्रोजेक्ट हुनेछन्; प्रोजेक्ट क्लाइन्ट बन्न चाहने संस्थाले Quan Bai लाई सम्पर्क गर्न सक्छन्, र फारममार्फत प्रतिक्रिया दिन सकिन्छ।"
+      ne: "Lindsay Wells ले एक्स्पोमा आउनुहुने सबैलाई र School of ICT को नाम उज्यालो पार्ने विद्यार्थीहरूलाई धन्यवाद दिनुहुन्छ, र धेरै पूर्वविद्यार्थीहरू आएको उल्लेख गर्नुहुन्छ। अक्टोबरको अर्को कार्यक्रममा दोब्बर प्रोजेक्ट हुनेछन्; प्रोजेक्ट क्लाइन्ट बन्न चाहने संस्थाले Quan Bai लाई सम्पर्क गर्न सक्छन्, र फारममार्फत प्रतिक्रिया दिन सकिन्छ।"
     url: "https://www.linkedin.com/posts/lindsay-wells-24658b76_great-success-thanks-to-everyone-who-attended-share-7333363715813113856-_T4-/"
   - name: "Yu Wang"
     role:
@@ -110,17 +117,17 @@ linkedin_posts:
       - "/images/events/2025/ict-showcase-semester-1/linkedin-yu-wang-4.jpg"
     content:
       en: "It is a great experience to join the ICT Project Expo and present my app from the Mobile Application Development course. When I started, I knew very little about programming."
-      zh: "参加ICT项目展览会并展示我在移动应用开发课程中做的应用是一次很棒的经历。刚开始时，我对编程了解很少。"
+      zh: "参加ICT项目展示会并展示我在移动应用开发课程中做的应用是一次很棒的经历。刚开始时，我对编程了解很少。"
       ne: "ICT प्रोजेक्ट प्रदर्शनीमा सहभागी भई मोबाइल एप्लिकेसन डेभलपमेन्ट कोर्सको मेरो एप प्रस्तुत गर्नु एकदम राम्रो अनुभव थियो। सुरुमा मसँग प्रोग्रामिङबारे धेरै जानकारी थिएन।"
     summary:
       en: "Yu Wang presented an app from the Mobile Application Development unit at the ICT Project Expo, after starting the course knowing very little about programming. The post credits Lindsay Wells's guidance and highlights other projects on show, including SeaTalk, smart recycling systems, price-comparison sites and games."
       zh: "Yu Wang在ICT项目展上展示了移动应用开发课程中完成的应用，而入学时几乎不懂编程。帖子感谢了Lindsay Wells的指导，并提到展会上的其他项目，如SeaTalk、智能回收系统、比价网站和游戏。"
-      ne: "प्रोग्रामिङबारे सुरुमा धेरै थोरै मात्र जानेका Yu Wang ले ICT Project Expo मा Mobile Application Development कोर्समा बनाएको एप प्रस्तुत गरे। पोस्टले Lindsay Wells को मार्गदर्शनलाई श्रेय दिन्छ र SeaTalk, स्मार्ट रिसाइक्लिङ प्रणाली, मूल्य तुलना गर्ने साइट र खेलहरू जस्ता अन्य प्रोजेक्टहरू पनि उल्लेख गर्छ।"
+      ne: "प्रोग्रामिङबारे सुरुमा धेरै थोरै मात्र जानेका Yu Wang ले ICT Project Expo मा Mobile Application Development कोर्समा बनाएको एप प्रस्तुत गर्नुभयो। पोस्टले Lindsay Wells को मार्गदर्शनलाई श्रेय दिन्छ र SeaTalk, स्मार्ट रिसाइक्लिङ प्रणाली, मूल्य तुलना गर्ने साइट र खेलहरू जस्ता अन्य प्रोजेक्टहरू पनि उल्लेख गर्छ।"
     url: "https://www.linkedin.com/posts/yu-wang-solana_ictprojectexpo-utas-universityoftasmania-ugcPost-7333462253070884864-Ew3c/"
   - name: "Erin Roehrer"
     role:
       en: "Deputy Chair, Academic Senate - University of Tasmania; Associate Head Students - School of ICT - University of Tasmania"
-      zh: "University of Tasmania 学术评议会副主席；School of ICT 学生事务副院长"
+      zh: "塔斯马尼亚大学学术评议会副主席；ICT 学院学生事务副院长"
       ne: "Deputy Chair, Academic Senate - University of Tasmania; Associate Head Students - School of ICT - University of Tasmania"
     content:
       en: "Would be wonderful to see Alumni and Industry come and support our wonderful ICT students!"
@@ -128,13 +135,13 @@ linkedin_posts:
       ne: "पूर्वविद्यार्थी र उद्योगका साथीहरू आएर हाम्रा अद्भुत ICT विद्यार्थीहरूलाई सहयोग गरेको देख्न पाए राम्रो हुन्थ्यो!"
     summary:
       en: "Erin Roehrer shares Lindsay Wells's invitation to the returning School of ICT Demo Day and encourages alumni and industry to come and support the ICT students."
-      zh: "Erin Roehrer 转发了 Lindsay Wells 关于 School of ICT 恢复举办 Demo Day 的邀请，并鼓励校友和业界前来支持 ICT 学生。"
+      zh: "Erin Roehrer 转发了 Lindsay Wells 关于 ICT 学院恢复举办 Demo Day 的邀请，并鼓励校友和业界前来支持 ICT 学生。"
       ne: "Erin Roehrer ले फर्किएको School of ICT Demo Day का लागि Lindsay Wells को निमन्त्रणा साझा गर्नुहुन्छ, र पूर्वविद्यार्थी तथा उद्योगलाई ICT विद्यार्थीहरूलाई सहयोग गर्न आउन प्रोत्साहन गर्नुहुन्छ।"
     url: "https://www.linkedin.com/posts/erin-roehrer_would-be-wonderful-to-see-alumni-and-industry-share-7327916342110490624-eydv/"
   - name: "Nicole Herbert"
     role:
       en: "Professor, Head of School of ICT, University of Tasmania"
-      zh: "教授、University of Tasmania ICT 学院院长"
+      zh: "教授、塔斯马尼亚大学 ICT 学院院长"
       ne: "Professor, Head of School of ICT, University of Tasmania"
     avatar: "/images/events/2025/ict-showcase-semester-1/linkedin-nicole-herbert-avatar.jpg"
     content:
@@ -143,14 +150,14 @@ linkedin_posts:
       ne: "यति वर्षपछि यो फर्किएको छ! राम्रो पहल, Lindsay Wells। स्थानीय उद्योगका साथीहरूलाई आएर हाम्रा हुन लागेका स्नातकहरूले के गर्न सक्छन् हेर्न म प्रोत्साहन गर्न चाहन्छु।"
     summary:
       en: "Nicole Herbert endorses Lindsay Wells's plan to bring back the School of ICT Demo Day and encourages local industry members to drop by and see what the pending graduates can do."
-      zh: "Nicole Herbert 支持 Lindsay Wells 恢复 School of ICT Demo Day 的计划，并鼓励本地业界前来看看即将毕业的学生能够做到什么。"
+      zh: "Nicole Herbert 支持 Lindsay Wells 恢复 ICT 学院 Demo Day 的计划，并鼓励本地业界前来看看即将毕业的学生能够做到什么。"
       ne: "Nicole Herbert ले School of ICT Demo Day फर्काउने Lindsay Wells को योजनाको समर्थन गर्नुहुन्छ, र स्थानीय उद्योगलाई आएर हुन लागेका स्नातकहरूको काम हेर्न प्रोत्साहन गर्नुहुन्छ।"
     url: "https://www.linkedin.com/posts/nicole-herbert0_its-coming-back-after-all-these-years-great-share-7329620867045306368-13kO/"
   - name: "Lindsay Wells"
     role:
-      en: "Senior Lecturer at University of Tasmania"
-      zh: "University of Tasmania 高级讲师"
-      ne: "Senior Lecturer, University of Tasmania"
+      en: "Lecturer, Games and Mobile Apps, University of Tasmania"
+      zh: "游戏与移动应用讲师，塔斯马尼亚大学"
+      ne: "गेम्स तथा मोबाइल एपका लेक्चरर, University of Tasmania"
     avatar: "/images/events/2025/ict-showcase-semester-1/linkedin-lindsay-wells-3-avatar.jpg"
     content:
       en: "Hi all, ahead of Wednesday's expo event, we have now released the Digital Program."
@@ -159,18 +166,18 @@ linkedin_posts:
     summary:
       en: "Lindsay Wells releases the digital programme ahead of Wednesday's ICT Capstone Project Expo, with posters, playable games and videos, plus selected work from games, mobile app, VR and animation units."
       zh: "Lindsay Wells 在周三 ICT Capstone Project Expo 之前发布了电子议程，可浏览海报、试玩游戏和观看视频，此外还有游戏、移动应用、VR 和动画等课程的精选作品。"
-      ne: "Lindsay Wells ले बुधबारको ICT Capstone Project Expo अघि डिजिटल कार्यक्रम सार्वजनिक गर्नुहुन्छ, जसमा पोस्टर, खेल्न मिल्ने खेल र भिडियो छन्, साथै गेम्स, मोबाइल एप, VR र एनिमेसन युनिटका छानिएका काम पनि छन्।"
+      ne: "Lindsay Wells ले बुधबारको ICT Capstone Project Expo अघि डिजिटल कार्यक्रम सार्वजनिक गर्नुहुन्छ, जसमा पोस्टर, खेल्न मिल्ने गेम र भिडियो छन्, साथै गेम्स, मोबाइल एप, VR र एनिमेसन युनिटका छानिएका काम पनि छन्।"
     url: "https://www.linkedin.com/posts/lindsay-wells-24658b76_ict-capstone-project-expo-digital-programme-share-7332641798709805057-9_r6/"
   - name: "Nicole Herbert"
     role:
       en: "Professor, Head of School of ICT, University of Tasmania"
-      zh: "教授、University of Tasmania ICT 学院院长"
+      zh: "教授、塔斯马尼亚大学 ICT 学院院长"
       ne: "Professor, Head of School of ICT, University of Tasmania"
     avatar: "/images/events/2025/ict-showcase-semester-1/linkedin-nicole-herbert-avatar.jpg"
     content:
       en: "Today is the day. ICT project demo day makes its long awaited return. Have a great day everyone. Please come along and support our almost graduates."
       zh: "就是今天。期待已久的 ICT 项目 Demo Day 终于回归。祝大家度过美好的一天，欢迎前来支持我们即将毕业的学生。"
-      ne: "आजै हो। धेरै पर्खिएको ICT प्रोजेक्ट डेमो डे फर्किएको छ। सबैलाई शुभकामना। कृपया आएर हाम्रा लगभग स्नातक भइसकेका विद्यार्थीहरूलाई साथ दिनुहोस्।"
+      ne: "आज त्यो दिन हो। धेरै पर्खिएको ICT प्रोजेक्ट डेमो डे फर्किएको छ। सबैलाई शुभकामना। कृपया आएर हाम्रा लगभग स्नातक भइसकेका विद्यार्थीहरूलाई साथ दिनुहोस्।"
     summary:
       en: "On the morning of the expo, Nicole Herbert marks the return of ICT project demo day and invites people to come along and support the almost-graduates, sharing Lindsay Wells's newly released digital programme."
       zh: "展览当天上午，Nicole Herbert 宣布期待已久的 ICT 项目 Demo Day 回归，邀请大家前来支持即将毕业的学生，并转发了 Lindsay Wells 刚发布的电子议程。"
@@ -190,9 +197,9 @@ linkedin_posts:
       zh: "今天 UTAS ICT Project Expo 的到场人数太棒了！我一走进去，还看到了自己当年的游戏在展出 😅"
       ne: "आज UTAS ICT Project Expo मा कस्तो राम्रो उपस्थिति! म छिरेँ र आफ्नै खेल प्रदर्शनमा रहेको पनि देखें 😅"
     summary:
-      en: "Brodie Farrell-Oates, an alumnus, recaps a strong turnout at the UTAS ICT Project Expo, where he spotted his own game on display, congratulates the students and staff, and notes his respect for teams completing projects in a single semester."
-      zh: "校友 Brodie Farrell-Oates 回顾了 UTAS ICT Project Expo 的热烈场面，他在现场看到了自己当年的游戏，并向学生和教职员工表示祝贺，同时提到现在项目只需一个学期完成，更让他敬佩学生们。"
-      ne: "पूर्वविद्यार्थी Brodie Farrell-Oates ले UTAS ICT Project Expo मा राम्रो उपस्थिति सम्झनुहुन्छ, जहाँ उहाँले आफ्नै खेल प्रदर्शनमा देख्नुभयो, विद्यार्थी र कर्मचारीलाई बधाई दिनुहुन्छ, र एक सेमेस्टरमै प्रोजेक्ट सक्ने टोलीहरूप्रति सम्मान व्यक्त गर्नुहुन्छ।"
+      en: "Brodie Farrell-Oates, an alumnus, recaps a strong turnout at the UTAS ICT Project Expo, where Brodie's own game was on display, congratulates the students and staff, and notes respect for teams completing projects in a single semester."
+      zh: "校友 Brodie Farrell-Oates 回顾了 UTAS ICT Project Expo 的热烈场面，在现场看到了自己当年的游戏，并向学生和教职员工表示祝贺，并表示，各团队要在一个学期内完成项目，令人佩服。"
+      ne: "पूर्वविद्यार्थी Brodie Farrell-Oates ले UTAS ICT Project Expo मा राम्रो उपस्थिति रहेको लेख्नुहुन्छ, जहाँ उहाँले आफ्नै गेम प्रदर्शनमा देख्नुभयो, विद्यार्थी र कर्मचारीलाई बधाई दिनुहुन्छ, र एक सेमेस्टरमै प्रोजेक्ट सक्ने टोलीहरूप्रति सम्मान व्यक्त गर्नुहुन्छ।"
     url: "https://www.linkedin.com/posts/brodiefarrell_what-a-great-turnout-at-the-utas-ict-project-ugcPost-7333300036224634880-qOf8/"
 projects:
   - name:

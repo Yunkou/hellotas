@@ -18,13 +18,7 @@
         <ol class="journey-first-grid">
           {{ range $i, $s := hugo.Data.journey.step1.firstSteps }}
           <li class="journey-first-card">
-            <span class="journey-first-icon" aria-hidden="true">
-              <img src="{{ printf "icons/journey/%s.svg" $s.icon | relURL }}"
-                   alt=""
-                   width="24"
-                   height="24">
-              <span class="journey-first-num">{{ add $i 1 }}</span>
-            </span>
+            <span class="journey-first-num" aria-hidden="true">{{ add $i 1 }}</span>
 
             <div>
               <h3>{{ i18n $s.titleKey }}</h3>
@@ -32,8 +26,8 @@
               {{ with $s.links }}
               <div class="journey-first-links">
                 {{ range . }}
-                {{ $external := strings.HasPrefix .href "http" }}
-                <a href="{{ .href | safeURL }}"{{ if $external }} target="_blank" rel="noopener"{{ end }}>{{ with .labelKey }}{{ i18n . }}{{ end }}{{ .label }} {{ if $external }}↗{{ else }}↓{{ end }}</a>
+                {{ $external := strings.HasPrefix .href "http" }}{{ $mail := strings.HasPrefix .href "mailto:" }}
+                <a href="{{ .href | safeURL }}"{{ if $external }} target="_blank" rel="noopener"{{ end }}>{{ with .labelKey }}{{ i18n . }}{{ end }}{{ .label }}{{ if $external }} ↗{{ else if not $mail }} ↓{{ end }}</a>
                 {{ end }}
               </div>
               {{ end }}
@@ -47,8 +41,8 @@
         {{ range hugo.Data.journey.step1.priorities }}
         <article class="journey-priority-card{{ with .tips }} journey-priority-card--detailed{{ end }}"{{ with .id }} id="{{ . }}"{{ end }}>
           <div class="journey-priority-media">
-            {{- $img := partial "img.html" (dict "src" .image "widths" (slice 480 760 1100)) }}
-            <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 1100px) 100vw, 980px"{{ end }} alt="{{ i18n .altKey }}" width="140" height="140"{{ with .imagePosition }} style="object-position: {{ . | safeCSS }}"{{ end }}>
+            {{- $img := partial "img.html" (dict "src" .image "widths" (slice 640 1100 1600 2400)) }}
+            <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}" sizes="(max-width: 1280px) 100vw, 1200px"{{ end }} alt="{{ i18n .altKey }}" width="140" height="140"{{ with .imagePosition }} style="object-position: {{ . | safeCSS }}"{{ end }}>
           </div>
           <div class="journey-priority-body">
             <div class="journey-priority-head">
@@ -61,16 +55,7 @@
             <ul class="journey-tip-list">
               {{ range . }}
               <li class="journey-tip">
-                <div class="journey-tip-head">
-                  <span class="journey-tip-icon" aria-hidden="true">
-                    <img src="{{ printf "icons/journey/%s.svg" .icon | relURL }}"
-                         alt=""
-                         width="24"
-                         height="24">
-                  </span>
-
-                  <h3>{{ i18n .titleKey }}</h3>
-                </div>
+                <h3>{{ i18n .titleKey }}</h3>
                 <p>{{ i18n .textKey | safeHTML }}</p>
               </li>
               {{ end }}
@@ -99,10 +84,6 @@
           {{ range hugo.Data.journey.step1.basics }}
           <article class="journey-basic-card">
             <div class="journey-basic-head">
-              <div class="journey-basic-icon">
-                {{- $img := partial "img.html" (dict "src" .image "width" 60) }}
-                <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}"{{ end }} alt="{{ i18n .altKey }}" loading="lazy" width="60" height="60">
-              </div>
               <h3>{{ i18n .titleKey }}</h3>
             </div>
             <ul class="journey-basic-list">
@@ -131,7 +112,7 @@
 
       <aside class="journey-note">
         <h3>{{ i18n "journeyStep1MissedTitle" }}</h3>
-        <p>{{ i18n "journeyStep1MissedText" | safeHTML }}</p>
+        <p>{{ printf (i18n "journeyStep1MissedText") ("utas/" | relLangURL) | safeHTML }}</p>
       </aside>
 
       <section class="journey-next">
@@ -139,7 +120,7 @@
           <h3>{{ i18n "journeyStep1NextTitle" }}</h3>
           <p>{{ i18n "journeyStep1NextText" }}</p>
         </div>
-        <a href="{{ "journey/step-2/" | relLangURL }}" class="btn-primary journey-next-btn">{{ i18n "journeyStep1NextCta" }}</a>
+        <a href="{{ "journey/step-3/" | relLangURL }}" class="btn-primary journey-next-btn">{{ i18n "journeyStep1NextCta" }}</a>
       </section>
 
       <p class="journey-credit">{{ i18n "journeyStep1PhotoCredit" }}</p>

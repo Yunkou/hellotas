@@ -23,7 +23,6 @@
       <button type="button" class="place-photo" data-caption="{{ i18n $ph.altKey }}" aria-label="{{ i18n "placePhotoEnlarge" }}: {{ i18n $ph.altKey }}">
         {{- $img := partial "img.html" (dict "src" $ph.src "width" 260) }}
         <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}"{{ end }} data-full="{{ $img.full }}" alt="{{ i18n $ph.altKey }}" loading="lazy" decoding="async" width="260" height="200">
-        <span class="place-photo-zoom" aria-hidden="true">🔍</span>
       </button>
     </li>
     {{ end }}
@@ -53,7 +52,7 @@
     {{ end }}
     {{ with $p.feature }}
     <div class="place-map place-feature">
-      {{- $img := partial "img.html" (dict "src" .src "widths" (slice 480 760 1100)) }}
+      {{- $img := partial "img.html" (dict "src" .src "widths" (slice 480 760 1200)) }}
       <img src="{{ $img.src }}"{{ with $img.srcset }} srcset="{{ . }}"{{ end }} sizes="(max-width: 900px) 100vw, 560px" alt="{{ i18n .altKey }}" width="{{ $img.width }}" height="{{ $img.height }}" loading="lazy" decoding="async">
       <a class="place-map-link" href="{{ .href }}" target="_blank" rel="noopener">{{ i18n .labelKey }} ↗</a>
     </div>
@@ -103,7 +102,7 @@
         {{ range . }}
         <div>
           <dt>{{ i18n .labelKey }}</dt>
-          <dd>{{ if .href }}<a href="{{ .href | safeURL }}"{{ if strings.HasPrefix .href "http" }} target="_blank" rel="noopener"{{ end }}>{{ i18n .valueKey }}</a>{{ else }}{{ i18n .valueKey }}{{ end }}</dd>
+          <dd>{{ if .href }}{{ $ext := strings.HasPrefix .href "http" }}<a href="{{ if or $ext (strings.HasPrefix .href "#") (strings.HasPrefix .href "mailto:") }}{{ .href | safeURL }}{{ else }}{{ .href | relLangURL }}{{ end }}"{{ if $ext }} target="_blank" rel="noopener"{{ end }}>{{ i18n .valueKey }}{{ if not $ext }} →{{ end }}</a>{{ else }}{{ i18n .valueKey }}{{ end }}</dd>
         </div>
         {{ end }}
       </dl>

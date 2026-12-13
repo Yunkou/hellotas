@@ -10,7 +10,6 @@ import pytest
 from hellotas_collector.fetch import Blocked, FetchError, Page
 
 FIXTURES = Path(__file__).parent / "fixtures"
-REPO = Path(__file__).resolve().parents[2]
 HOBART = ZoneInfo("Australia/Hobart")
 NOW = datetime(2026, 11, 5, 9, 0, tzinfo=HOBART)
 
@@ -43,14 +42,9 @@ class FakeFetcher:
 
 @pytest.fixture
 def site(tmp_path: Path) -> Path:
-    """A minimal copy of the site: hugo.toml, the real collector config, and sample events (two upcoming, one archived).
-
-    The sample events are frozen copies under tests/fixtures/site, so editing or archiving the live
-    data files doesn't break the tests."""
+    """A small site made only for the tests (fixtures/site): its own settings, two upcoming events and one past one.
+    Nothing is read from the real site, so changing real events or settings never breaks a test."""
+    shutil.copytree(FIXTURES / "site", tmp_path, dirs_exist_ok=True)
     (tmp_path / "hugo.toml").write_text('baseURL = "https://example.org/"\n')
-    (tmp_path / "collector").mkdir()
-    shutil.copy(REPO / "collector" / "sources.yaml", tmp_path / "collector" / "sources.yaml")
-    site_data = FIXTURES / "site" / "data"
-    shutil.copytree(site_data, tmp_path / "data")
     (tmp_path / "static" / "images" / "happening").mkdir(parents=True)
     return tmp_path

@@ -8,6 +8,7 @@
                 dict "title" … "sub" … "empty" …
     calendar, calendarTitle   optional i18n keys for the calendar's line and heading
     middle      optional HTML placed between the upcoming events and the calendar (the GDG page's past events)
+    follow      optional link for a "Follow on LinkedIn" button when nothing is coming up (the GDG page)
 */ -}}
 {{- $page := .page -}}
 {{- $only := .host | default "" -}}
@@ -153,7 +154,7 @@
   {{ with sort (where $events "pinned" "gt" 0) "pinned" }}
   <div class="hp-section hp-picks-section" id="recommended" data-picks>
     <div class="hp-head">
-      <h2>{{ partial "pin-icon.html" 24 }}{{ i18n "happeningPickedTitle" }}</h2>
+      <h2>{{ i18n "happeningPickedTitle" }}</h2>
       <p>{{ i18n "happeningPickedSub" }}</p>
     </div>
     <div class="hp-deck" data-deck aria-roledescription="carousel" aria-label="{{ i18n "happeningPickedTitle" }}">
@@ -204,11 +205,11 @@
           <span class="hp-row-day" data-day>{{ (time .start).Format "2" }}</span>
         </span>
         <span class="hp-row-main">
-          {{ if .pinned }}<span class="hp-row-pin">{{ partial "pin-icon.html" 12 }}{{ i18n "happeningPinned" }}</span>{{ end }}
+          {{ if .pinned }}<span class="hp-row-pin">{{ i18n "happeningPinned" }}</span>{{ end }}
           <span class="hp-row-title">{{ .title }}</span>
           {{ with .host }}<span class="hp-row-host">{{ . }}</span>{{ end }}
         </span>
-        <span class="hp-row-place">{{ if eq .format "online" }}{{ .formatLabel }}{{ else }}{{ .location }}{{ end }}</span>
+        <span class="hp-row-place fact-line">{{ partial "fact-icon.html" (cond (eq .format "online") "online" "place") }}<span>{{ if eq .format "online" }}{{ .formatLabel }}{{ else }}{{ .location }}{{ end }}</span></span>
         <span class="hp-row-when"><time datetime="{{ .start }}" data-when data-time-only>{{ .fallbackDate }}</time><span class="hp-when-slot" data-status hidden></span></span>
         {{ with .url }}<a class="hp-row-link" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "happeningOfficialPage" }} <span aria-hidden="true">↗</span><span class="sr-only"> ({{ i18n "happeningNewTab" }})</span></a>{{ end }}
       </li>
@@ -217,6 +218,7 @@
 
     <div class="hp-empty" data-upcoming-empty hidden>
       <p>{{ i18n $keys.empty }}</p>
+      {{ with $.follow }}<a class="hp-follow-li" href="{{ . }}" target="_blank" rel="noopener"><span class="linkedin-icon" aria-hidden="true">in</span>{{ i18n "gdgFollowButton" }} <span aria-hidden="true">↗</span><span class="sr-only"> ({{ i18n "happeningNewTab" }})</span></a>{{ end }}
     </div>
 
     <div class="events-empty" data-search-empty hidden>

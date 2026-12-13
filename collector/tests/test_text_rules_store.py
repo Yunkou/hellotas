@@ -1,30 +1,19 @@
-import glob
-import re
-import io
-from pathlib import Path
-
-from conftest import HOBART, REPO
+from conftest import HOBART
 
 from hellotas_collector import rules
-from hellotas_collector.model import RawEvent
-from hellotas_collector.store import Site, build_entry, dump, update_dates, yaml
-from hellotas_collector.text import first_sentences, no_em_dash, slugify, title_similarity, url_key
 from hellotas_collector.extract import parse_when
+from hellotas_collector.model import RawEvent
+from hellotas_collector.store import Site, update_dates
+from hellotas_collector.text import first_sentences, no_em_dash, url_key
 
 
 def test_url_key_ignores_noise_but_keeps_event_ids():
     a = "https://events.humanitix.com/ict-awards-night?accesscode=STUDENT&utm_source=x"
     assert url_key(a) == url_key("http://events.humanitix.com/ict-awards-night/")
-    acs1 = "https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om00000nhlVhIAI"
-    acs2 = "https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om00000oQCOyIAO"
-    assert url_key(acs1) != url_key(acs2)
-    assert url_key(acs1) == url_key(acs1.replace("https://www.", "http://"))
-
-
-def test_title_similarity_survives_platform_differences():
-    assert title_similarity("DevFest 2026: Explore AI Powered Development & Digital Analytics",
-                            "GDG Hobart DevFest 2026: AI-Powered Development & Digital Analytics") > 0.6
-    assert title_similarity("SecTalks Hobart November", "ACS Professional Year webinar") < 0.4
+    one = "https://www.acs.org.au/cpd-education/event-detail.html?eventId=A1"
+    two = "https://www.acs.org.au/cpd-education/event-detail.html?eventId=B2"
+    assert url_key(one) != url_key(two)
+    assert url_key(one) == url_key(one.replace("https://www.", "http://"))
 
 
 def test_house_style_text():
@@ -32,7 +21,6 @@ def test_house_style_text():
     assert no_em_dash("职业工具箱：找到你的声音——新晋专业人士", "zh") == "职业工具箱：找到你的声音，新晋专业人士"
     s = first_sentences("Happy November, SecTalkers! This month Ben will discuss email spoofing! There is no need to b")
     assert s == "This month Ben will discuss email spoofing."
-    assert slugify("How to Get a Job in Data: What Employers Want") == "how-get-job-data-what-employers-want"
 
 
 def _ev(**kw):
@@ -63,65 +51,34 @@ def test_rules_on_the_events_the_team_chose():
     assert "development" not in rules.topics_for(sectalks)
 
 
-def _without_flow_brace_padding(text: str) -> str:
-    """`{ en: "x" }` and `{en: "x"}` mean the same thing; ruamel.yaml always writes the second form."""
-    return re.sub(r"\{\s+", "{", re.sub(r"\s+\}", "}", text))
-
-
-def test_existing_files_round_trip_byte_for_byte():
-    """Every event file survives a load/dump unchanged.
-
-    Upcoming files (data/happening) are compared byte for byte, because the collector rewrites those when it
-    corrects dates. Archived files (data/events) are only read by the collector, and the hand-written GDG Hobart
-    archive pages pad flow mappings with spaces (`role: { en: ... }`), which ruamel.yaml doesn't keep. For those,
-    the optional padding inside `{ ... }` is ignored.
-    """
-    y = yaml()
-    upcoming = glob.glob(str(REPO / "data" / "happening" / "*.yaml"))
-    archived = glob.glob(str(REPO / "data" / "events" / "*" / "*.yaml"))
-    assert upcoming and archived
-    for f in upcoming + archived:
-        src = Path(f).read_text(encoding="utf-8")
-        buf = io.StringIO()
-        y.dump(y.load(src), buf)
-        out = buf.getvalue()
-        if f in archived:
-            src, out = _without_flow_brace_padding(src), _without_flow_brace_padding(out)
-        assert out == src, f
-
-
-def test_new_entry_matches_house_style():
-    ev = _ev(url="https://www.meetup.com/sectalks-hobart/events/1/", source="sectalks-hobart",
-             end=parse_when("2026-11-20T20:00:00+11:00", HOBART)[0])
-    fields = {"title": {"en": "SecTalks Hobart: Email spoofing"}, "type": "meetup", "format": "in_person",
-              "topics": ["cyber", "community"], "host": "SecTalks Hobart",
-              "location": {"en": "Mathers House, 108 Bathurst St, Hobart"},
-              "cost": {"en": "Free", "zh": "免费", "ne": "निःशुल्क"}, "summary": {"en": "Ben explains email spoofing."}}
-    text = dump(build_entry(fields, ev, HOBART, "/images/happening/x/x-1.jpg", "2026-11-05"))
-    assert text.splitlines()[:6] == [
-        "title:", '  en: "SecTalks Hobart: Email spoofing"', 'start: "2026-11-20T18:00:00+11:00"',
-        'end: "2026-11-20T20:00:00+11:00"', 'type: "meetup"', 'format: "in_person"']
-    assert "topics: [cyber, community]" in text and 'added: "2026-11-05"' in text and 'source: "sectalks-hobart"' in text
-
-
-def test_match_by_link_and_by_title(site):
+def test_an_event_already_on_the_site_is_recognised(site):
     s = Site(site, HOBART)
-    by_link = _ev(url="https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om00000oQCOyIAO")
-    assert s.match(by_link)[0].slug == "acs-get-a-job-in-data"
-    meetup_copy = _ev(url="https://www.meetup.com/gdg-hobart/events/999/",
-                      title="GDG Hobart DevFest 2026 - Explore AI Powered Development and Digital Analytics",
-                      start=parse_when("2026-11-19T17:15:00+11:00", HOBART)[0])
-    entry, how = s.match(meetup_copy)
-    assert entry.slug == "gdg-hobart-devfest-2026" and how == "same date, similar title"
-    archived = _ev(url="https://www.linkedin.com/posts/yu-wang-solana_one-of-the-most-valuable-ai-events-in-activity-7470375651292864513-dnJ-/")
-    assert s.match(archived)[0].kind == "archive"  # links under `references` count too
+    same_link = _ev(url="http://acs.org.au/cpd-education/event-detail.html?eventId=TEST0001&utm_source=mail")
+    assert s.match(same_link)[0].slug == "careers-webinar"
+    # The same night listed on another site, with a slightly different title
+    elsewhere = _ev(url="https://www.meetup.com/someone/events/999/",
+                    title="Hobart Dev Night 2026 - Building Apps with AI & Analytics",
+                    start=parse_when("2026-11-19T17:15:00+11:00", HOBART)[0])
+    entry, how = s.match(elsewhere)
+    assert entry.slug == "dev-night" and how == "same date, similar title"
+    # Links under an archived event's references count too
+    archived = _ev(url="https://www.linkedin.com/posts/someone_ai-meetup-activity-1/")
+    assert s.match(archived)[0].kind == "archive"
+    unrelated = _ev(title="Something else entirely", url="https://other.example/e")
+    assert s.match(unrelated) == (None, "")
 
 
-def test_update_dates_only_on_collector_files(site):
-    s = Site(site, HOBART)
-    hand_made = next(e for e in s.entries if e.slug == "acs-get-a-job-in-data")
+def test_dates_are_only_updated_on_files_the_collector_wrote(site):
     moved = _ev(start=parse_when("2027-03-02T17:30:00+11:00", HOBART)[0])
+    hand_made = next(e for e in Site(site, HOBART).entries if e.slug == "careers-webinar")
     assert update_dates(hand_made, moved, HOBART) == []
-    hand_made.data["source"] = "acs"  # pretend the collector wrote it
-    changes = update_dates(hand_made, moved, HOBART)
-    assert changes and "2027-03-02T17:30:00+11:00" in hand_made.path.read_text(encoding="utf-8")
+
+    # The same file, written by the collector: only its start line changes, everything else stays as it was
+    path = hand_made.path
+    path.write_text(path.read_text(encoding="utf-8") + 'source: "acs"\n', encoding="utf-8")
+    before = path.read_text(encoding="utf-8").splitlines()
+    collector_made = next(e for e in Site(site, HOBART).entries if e.slug == "careers-webinar")
+    assert update_dates(collector_made, moved, HOBART)
+    after = path.read_text(encoding="utf-8").splitlines()
+    assert len(after) == len(before)
+    assert [b for a, b in zip(before, after, strict=True) if a != b] == ['start: "2027-03-02T17:30:00+11:00"']

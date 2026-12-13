@@ -24,8 +24,12 @@
     {{ if $facts.tbc }}
     <p class="event-detail-meta">{{ i18n "eventDetailsTBC" }}</p>
     {{ else }}
-    {{ with $facts.location }}<p class="event-detail-meta">{{ . }}</p>{{ end }}
-    {{ with $facts.when }}<p class="event-detail-meta">{{ . }}</p>{{ end }}
+    {{ if or $facts.when $facts.location }}
+    <ul class="hp-facts event-detail-facts">
+      {{ with $facts.when }}<li>{{ partial "fact-icon.html" "date" }}<span>{{ . }}</span></li>{{ end }}
+      {{ with $facts.location }}<li>{{ partial "fact-icon.html" "place" }}<span>{{ . }}</span></li>{{ end }}
+    </ul>
+    {{ end }}
     {{ end }}
     {{ partial "event-people.html" (dict "speakers" .Params.speakers "organisers" .Params.organisers "host" .Params.host) }}
 
@@ -165,11 +169,10 @@
       {{ with .Params.student_voice }}
       <figure class="voice-feature">
         <blockquote>{{ . }}</blockquote>
-        {{ with $.Params.student_role }}<figcaption>— {{ . }}</figcaption>{{ end }}
+        {{ with $.Params.student_role }}<figcaption>{{ . }}</figcaption>{{ end }}
       </figure>
       {{ else }}
       <div class="lp-empty">
-        <span class="lp-empty-icon" aria-hidden="true">in</span>
         <h3>{{ i18n "noPostsTitle" }}</h3>
         <p>{{ i18n "noPostsText" }}</p>
       </div>
@@ -236,7 +239,6 @@
       </ul>
     </section>
     {{ end }}
-
     {{ with $.Params.awards_note }}<p class="award-note">{{ . }}</p>{{ end }}
   </div>
   {{ end }}
@@ -275,7 +277,7 @@
         <span class="linkedin-label">{{ .Params.voice_label | default (i18n "studentVoice") }}</span>
       </div>
       <p class="voice-quote">"{{ .Params.student_voice }}"</p>
-      <p class="voice-role">— {{ .Params.student_role }}</p>
+      <p class="voice-role">{{ .Params.student_role }}</p>
     </div>
   </div>
   {{ end }}
