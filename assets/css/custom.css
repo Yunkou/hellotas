@@ -87,31 +87,6 @@ img { max-width: 100%; display: block; }
   width: auto;
 }
 
-/* Discord invite beside the logo (params.discordInvite in hugo.toml). The inline desktop menu has only ~19px to
-   spare (English), so the button stays small and the logo gives up a little width to keep the menu from folding. */
-.nav-discord {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
-  width: 32px;
-  height: 32px;
-  margin-left: -14px; /* sit closer to the logo than the .nav gap */
-  border: 1px solid #E2E8F0;
-  border-radius: 50%;
-  background: #FFFFFF;
-  color: #5865F2;
-  transition: background 0.18s, border-color 0.18s;
-}
-
-.nav-discord svg { width: 19px; height: 19px; }
-.nav-discord:hover { background: #EEF0FE; border-color: #C7CCFA; }
-.nav-discord:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
-
-@media (min-width: 1181px) {
-  .site-header .logo:has(+ .nav-discord) img { height: 38px; }
-}
-
 .nav-links {
   display: flex;
   align-items: center;
@@ -3637,27 +3612,6 @@ html:has(.lightbox[open]) { overflow: hidden; }
 /* Narrow phones: the channels button keeps only its front icon, so the bar still fits beside the logo */
 @media (max-width: 410px) {
   .channel-stack-icon + .channel-stack-icon { display: none; }
-}
-
-/* Phones: the bar is already full beside the logo, so the logo and the button shrink to leave room for ☰ */
-@media (max-width: 520px) {
-  .site-header .logo:has(+ .nav-discord) img { height: 30px; }
-  .nav-discord { width: 30px; height: 30px; margin-left: -10px; }
-  .nav-discord svg { width: 17px; height: 17px; }
-}
-
-/* The English flag is wider than the others, so these widths need a little more room */
-@media (max-width: 380px) {
-  .site-header .logo:has(+ .nav-discord) img { height: 27px; }
-}
-
-@media (max-width: 360px) {
-  .site-header .logo:has(+ .nav-discord) img { height: 24px; }
-  .nav-discord { margin-left: -6px; }
-}
-
-@media (max-width: 340px) {
-  .site-header .logo:has(+ .nav-discord) img { height: 21px; }
 }
 
 @media (max-width: 360px) {
