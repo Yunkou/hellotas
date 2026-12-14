@@ -3,6 +3,12 @@
     <a href="{{ .Site.Home.RelPermalink }}" class="logo">
       <img src="{{ "images/brand/logo.svg" | relURL }}" alt="ICT Futures in Tasmania" width="397" height="84">
     </a>
+    {{- /* Discord invite, top-left beside the logo: the link is params.discordInvite in hugo.toml; empty hides the button */ -}}
+    {{- with site.Params.discordInvite }}
+    <a class="nav-discord" href="{{ . }}" target="_blank" rel="noopener" aria-label="{{ i18n "discordInviteLabel" }}" title="{{ i18n "discordInviteLabel" }}">
+      {{- partial "channel-icon.html" "discord" -}}
+    </a>
+    {{- end }}
     {{- /* Menu links, defined once: shown inline on wide screens and in the menu panel on narrower ones */ -}}
     {{- /* Issue #73 menu: Home, UTAS, Local Community, ICT Industry, Fun Time, Happening.
          Local Community opens Journey step 3 (issue #91). ICT Industry opens the /events/
