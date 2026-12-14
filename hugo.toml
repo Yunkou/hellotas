@@ -31,10 +31,6 @@ timeout = "10m"
   # the repository variable COMMUNITY_API_URL (or set HUGO_PARAMS_COMMUNITYAPI=http://127.0.0.1:8000 locally).
   communityAPI = ""
 
-  # Discord invite shown as a small Discord button beside the logo in the header (layouts/partials/header.html).
-  # Put the permanent invite link (https://discord.gg/...) here; leave it empty to hide the button.
-  discordInvite = "https://discord.gg/TAtXntsbj9"
-
   # Tawk.to live-chat widget for visitor feedback (issue #24). layouts/partials/tawkto.html adds the chat bubble in
   # the bottom-right corner of every page, in all three languages, only when both IDs are set. Both IDs are public
   # (they appear in the page source); leaving either one empty switches the widget off.
