@@ -1,9 +1,9 @@
 {
   "domain": "ictfutureintas.com",
   "baseURL": "https://ictfutureintas.com/",
-  "branch": "feat/header-discord-link (PR #131)",
-  "commit": "4a8ac76ee23b2d3d218979c4b92c115584793d05",
-  "builtAt": "2026-12-14T11:55:07+08:00",
-  "css": "custom.min.7196256dd5d95e4bb7b7e2859687f4fbcb6359aead524e7e5aab9feaaf3f6b1c.css",
+  "branch": "fix/header-discord-dropdown",
+  "commit": "76fe556d59d75d3b8aac9c25fc7038796b798263",
+  "builtAt": "2026-12-14T14:41:26+08:00",
+  "css": "custom.min.294b06b5d785a4a7c987ea0a57f598e8b0415ea1782352e45bb8aa95813d46dc.css",
   "cname": "ictfutureintas.com"
 }
