@@ -3,22 +3,22 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening zh//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:塔斯马尼亚欢迎：ICT活动 · 开发
+X-WR-CALNAME:塔斯马尼亚 ICT Futures：ICT 活动 · 开发
 X-WR-CALDESC:塔斯马尼亚及线上面向学生的ICT近期活动，来
- 自塔斯马尼亚欢迎网站。
+ 自塔斯马尼亚 ICT Futures 网站。
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 黑客松
 DESCRIPTION:Telstra 与 Cisco 联合举办的物联网黑客松：最多五
  人一队，把网络信号变成解决实际问题的方案，入围队
- 伍在墨尔本路演，角逐 6\,000 澳元奖金池。UTAS 也将派队
- 参赛。\n\n免费参赛\n\nhttps://telstra.brightidea.com/TIF2026
+ 伍在墨尔本路演，角逐 6\,000 澳元奖金池，UTAS 也参与其
+ 中。\n\n免费参赛\n\nhttps://telstra.brightidea.com/TIF2026
 LOCATION:线上开发 · 决赛在墨尔本 Telstra（242 Exhibition Street
  ）
 URL:https://telstra.brightidea.com/TIF2026
@@ -27,20 +27,35 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:gdg-hobart-devfest-2026@hellotas
-DTSTAMP:20261119T070619Z
-DTSTART:20261119T061500Z
-DTEND:20261119T074500Z
-SUMMARY:GDG Hobart DevFest 2026：AI驱动开发与数字分析
-DESCRIPTION:动手体验Android Studio中的Gemini（Bilue的Kartik Arora
- ），再学习把Google Analytics和Play Console数据做成Looker Studio
- 仪表板（MyState的Cynthia Wilanda）。\n\n免费 · 名额有限，
- 需报名\n\nhttps://gdg.community.dev/events/details/google-gdg-hobart-pr
- esents-devfest-2026-explore-ai-powered-development-amp-digital-analytics/
-LOCATION:UTAS Sandy Bay校区Centenary Building 132室
-URL:https://gdg.community.dev/events/details/google-gdg-hobart-presents-dev
- fest-2026-explore-ai-powered-development-amp-digital-analytics/
-CATEGORIES:ai,development,data
+UID:acs-esafety-safety-by-design@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20270202T063000Z
+DTEND:20270202T073000Z
+SUMMARY:eSafety 网络研讨会：在实践中应用“安全设计”
+DESCRIPTION:eSafety 专员办公室介绍如何把用户安全融入应用
+ 和数字产品的设计与开发，包含真实案例和现场问答。\n
+ \n免费\n\nhttps://www.acs.org.au/cpd-education/event-detail.html?eventId
+ =701Om00000mGfrdIAC
+LOCATION:线上
+URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
+ 00mGfrdIAC
+CATEGORIES:cyber,development
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unihack-2027@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:UNIHACK 2027
+DESCRIPTION:澳大利亚规模最大的学生黑客松：48 小时内自由
+ 创作，有导师指导和奖品。面向 18 岁及以上的大学和 TAF
+ E 学生，新手也欢迎。\n\n免费 · 现可预先报名\n\nhttps://w
+ ww.unihack.net/
+LOCATION:线上及线下
+URL:https://www.unihack.net/
+CATEGORIES:development,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening zh//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:塔斯马尼亚欢迎：ICT活动 · 网络安全
+X-WR-CALNAME:塔斯马尼亚 ICT Futures：ICT 活动 · 网络安全
 X-WR-CALDESC:塔斯马尼亚及线上面向学生的ICT近期活动，来
- 自塔斯马尼亚欢迎网站。
+ 自塔斯马尼亚 ICT Futures 网站。
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aisa-webinar-post-quantum-pki@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20261028T010000Z
 DTEND:20261028T020000Z
 SUMMARY:AISA网络研讨会：后量子密码PKI的实战抉择
@@ -27,7 +27,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart：直接冒充政府？
@@ -43,11 +43,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
-SUMMARY:AISA网络研讨会：当攻击者使用AI——防御者如何应
- 对
+SUMMARY:AISA网络研讨会：攻击者使用AI时，防御者如何应对
 DESCRIPTION:SentinelOne的Brett Williams剖析犯罪团伙如何在攻击
  全过程中利用AI，并介绍在不拖慢创新的前提下管控AI使
  用的实用方法。\n\nAISA会员免费\n\nhttps://www.aisa.org.au/Event
@@ -55,6 +54,55 @@ DESCRIPTION:SentinelOne的Brett Williams剖析犯罪团伙如何在攻击
 LOCATION:线上
 URL:https://www.aisa.org.au/Event.aspx?EventKey=OB281026
 CATEGORIES:cyber,ai
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:sectalks-hobart-december-2026-social-night-community@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20261208T070000Z
+DTEND:20261208T090000Z
+SUMMARY:SecTalks Hobart：12 月社交之夜
+DESCRIPTION:SecTalks Hobart 以一场轻松的社交之夜结束这一年
+ ，并一起讨论 2027 年想办哪些活动。无需带电脑，欢迎
+ 所有人参加。\n\n免费\n\nhttps://www.meetup.com/sectalks-hobart/eve
+ nts/317650370/
+LOCATION:Telegraph Hotel，19 Morrison St\, Hobart
+URL:https://www.meetup.com/sectalks-hobart/events/317650370/
+CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-esafety-safety-by-design@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20270202T063000Z
+DTEND:20270202T073000Z
+SUMMARY:eSafety 网络研讨会：在实践中应用“安全设计”
+DESCRIPTION:eSafety 专员办公室介绍如何把用户安全融入应用
+ 和数字产品的设计与开发，包含真实案例和现场问答。\n
+ \n免费\n\nhttps://www.acs.org.au/cpd-education/event-detail.html?eventId
+ =701Om00000mGfrdIAC
+LOCATION:线上
+URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
+ 00mGfrdIAC
+CATEGORIES:cyber,development
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:tasict-aisa-cyber-conference-2027@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20270818T230000Z
+DTEND:20270819T080000Z
+SUMMARY:TasICT-AISA 网络安全大会 2027
+DESCRIPTION:塔斯马尼亚规模最大的网络安全大会：一线专家
+ 分享最新威胁与防御，还能结识本地 ICT 企业和供应商。
+ \n\n2027 年 6 月开放报名\n\nhttps://www.tasict.com.au/event/2027-tas
+ ict-aisa-cyber-conference/
+LOCATION:霍巴特（场地待公布）
+URL:https://www.tasict.com.au/event/2027-tasict-aisa-cyber-conference/
+CATEGORIES:cyber,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

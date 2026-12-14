@@ -3,32 +3,31 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening ne//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:तस्मानियामा स्वागत: ICT क
- ार्यक्रमहरू · साइबर सुरक्षा
+X-WR-CALNAME:ICT Futures in Tasmania: ICT कार्यक्रमहर
+ ू · साइबर सुरक्षा
 X-WR-CALDESC:तस्मानिया र अनलाइनमा व
  िद्यार्थीका लागि आगामी ICT का
- र्यक्रमहरू\, तस्मानियामा स्
- वागतबाट।
+ र्यक्रमहरू\, ICT Futures in Tasmania बाट।
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:aisa-webinar-post-quantum-pki@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20261028T010000Z
 DTEND:20261028T020000Z
-SUMMARY:AISA वेबिनार: पोस्ट-क्वान्ट
- म क्रिप्टोग्राफी PKI का वास्त
- विक निर्णयहरू
+SUMMARY:AISA वेबिनार: राम्रो\, बिग्रे
+ को र हाइब्रिड (पोस्ट-क्वान्ट
+ म PKI)
 DESCRIPTION:Keyfactor का Tomas Gustavsson र Sven Rajala ले PKI 
  मा पोस्ट-क्वान्टम क्रिप्टो
  ग्राफी लागू गर्दा गरिने वास
- ्तविक निर्णयहरू — कुन एल्गो
- रिदम छान्ने र हाइब्रिड अपना
- उने कि नअपनाउने — बारे बताउन
- ुहुन्छ।\n\nAISA सदस्यहरूका लागि 
- निःशुल्क\n\nhttps://www.aisa.org.au/Event.aspx?EventKey=OB
- 260826
+ ्तविक निर्णयहरू\, जस्तै कुन 
+ एल्गोरिदम छान्ने र हाइब्रि
+ ड अपनाउने कि नअपनाउने\, बारे 
+ बताउनुहुन्छ।\n\nAISA सदस्यहरूक
+ ा लागि निःशुल्क\n\nhttps://www.aisa.org.au/Event
+ .aspx?EventKey=OB260826
 LOCATION:अनलाइन
 URL:https://www.aisa.org.au/Event.aspx?EventKey=OB260826
 CATEGORIES:cyber
@@ -37,7 +36,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart: सरकारकै नक्कल गर्न
@@ -58,12 +57,12 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA वेबिनार: आक्रमणकारीले AI
-  प्रयोग गर्दा — रक्षकहरूले क
- सरी जवाफ दिने
+  प्रयोग गर्दा रक्षकहरूले कस
+ री जवाफ दिने
 DESCRIPTION:SentinelOne का Brett Williams ले आपराधिक 
  समूहहरूले आक्रमणका हरेक चर
  णमा AI कसरी प्रयोग गर्छन् र नव
@@ -75,6 +74,68 @@ DESCRIPTION:SentinelOne का Brett Williams ले आपराधिक
 LOCATION:अनलाइन
 URL:https://www.aisa.org.au/Event.aspx?EventKey=OB281026
 CATEGORIES:cyber,ai
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:sectalks-hobart-december-2026-social-night-community@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20261208T070000Z
+DTEND:20261208T090000Z
+SUMMARY:SecTalks Hobart: डिसेम्बरको सामाजि
+ क साँझ
+DESCRIPTION:SecTalks Hobart ले रमाइलो सामाजिक
+  साँझ र 2027 मा के-के कार्यक्रम 
+ गर्ने भन्ने छलफलसहित वर्ष ब
+ िदा गर्दैछ। ल्यापटप चाहिँद
+ ैन\, सबैलाई स्वागत छ।\n\nनिःशु
+ ल्क\n\nhttps://www.meetup.com/sectalks-hobart/events/317650370/
+LOCATION:Telegraph Hotel\, 19 Morrison St\, Hobart
+URL:https://www.meetup.com/sectalks-hobart/events/317650370/
+CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:acs-esafety-safety-by-design@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20270202T063000Z
+DTEND:20270202T073000Z
+SUMMARY:eSafety वेबिनार: Safety by Design व्यवहा
+ रमा लागू गर्ने
+DESCRIPTION:eSafety Commissioner ले एप र डिजिटल उ
+ त्पादनको डिजाइन तथा विकासम
+ ै प्रयोगकर्ताको सुरक्षा कस
+ री समावेश गर्ने भन्ने वास्त
+ विक उदाहरण र प्रत्यक्ष प्रश
+ ्नोत्तरसहित देखाउँछ।\n\nनिःश
+ ुल्क\n\nhttps://www.acs.org.au/cpd-education/event-detail.html?eve
+ ntId=701Om00000mGfrdIAC
+LOCATION:अनलाइन
+URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
+ 00mGfrdIAC
+CATEGORIES:cyber,development
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:tasict-aisa-cyber-conference-2027@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20270818T230000Z
+DTEND:20270819T080000Z
+SUMMARY:TasICT-AISA Cyber Conference 2027
+DESCRIPTION:तस्मानियाको सबैभन्दा ठ
+ ूलो साइबर सुरक्षा सम्मेलन: अ
+ ग्रपङ्क्तिका विज्ञबाट पछिल
+ ्ला खतरा र सुरक्षा उपाय\, साथ
+ ै भेट्न सकिने स्थानीय ICT व्यव
+ साय र विक्रेता।\n\nजुन 2027 मा दर
+ ्ता खुल्छ\n\nhttps://www.tasict.com.au/event/2027-tasict-a
+ isa-cyber-conference/
+LOCATION:होबार्ट (स्थान घोषणा हुन 
+ बाँकी)
+URL:https://www.tasict.com.au/event/2027-tasict-aisa-cyber-conference/
+CATEGORIES:cyber,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening en//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Tasmania Welcome: ICT events · Community
+X-WR-CALNAME:ICT Futures in Tasmania: ICT events · Community
 X-WR-CALDESC:Upcoming ICT events for students in Tasmania and online\, from
-  Tasmania Welcome.
+  ICT Futures in Tasmania.
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:digital-child-in-tasmania@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20261104T060000Z
 DTEND:20261104T083000Z
 SUMMARY:The Digital Child in Tasmania
@@ -29,7 +29,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:sectalks-hobart-november-just-spoof-government@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20261110T070000Z
 DTEND:20261110T090000Z
 SUMMARY:SecTalks Hobart: Just spoof the government?
@@ -38,6 +38,88 @@ DESCRIPTION:Hobart's security meetup: Ben talks through a recent engagement
  cial page\n\nhttps://www.meetup.com/sectalks-hobart/events/317249458/
 LOCATION:Downstairs at Mathers House\, 108 Bathurst St\, Hobart
 URL:https://www.meetup.com/sectalks-hobart/events/317249458/
+CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:sectalks-hobart-december-2026-social-night-community@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20261208T070000Z
+DTEND:20261208T090000Z
+SUMMARY:SecTalks Hobart: December Social Night
+DESCRIPTION:SecTalks Hobart closes the year with a relaxed social night and
+  a chat about what the group should run in 2027. No laptop needed\, everyo
+ ne welcome.\n\nFree\n\nhttps://www.meetup.com/sectalks-hobart/events/31765
+ 0370/
+LOCATION:Telegraph Hotel\, 19 Morrison St\, Hobart
+URL:https://www.meetup.com/sectalks-hobart/events/317650370/
+CATEGORIES:cyber,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:utas-orientation-week-s1-2027@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:UTAS Orientation Week\, Semester 1 2027
+DESCRIPTION:The week before classes start: meet your course\, teachers and 
+ classmates\, find your way around campus and learn where to get help. Regi
+ ster for your sessions once the program is out.\n\nFree for UTAS students\
+ n\nhttps://www.utas.edu.au/study/starting-at-the-university/orientation-pr
+ ogram
+LOCATION:All UTAS campuses\, including Hobart and Launceston
+URL:https://www.utas.edu.au/study/starting-at-the-university/orientation-pr
+ ogram
+CATEGORIES:community,annual
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:unihack-2027@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:UNIHACK 2027
+DESCRIPTION:Australia's biggest student hackathon: 48 hours to build anythi
+ ng you like\, with mentors and prizes. Open to university and TAFE student
+ s aged 18 and over\, beginners included.\n\nFree · pre-register now\n\nht
+ tps://www.unihack.net/
+LOCATION:Online and in person
+URL:https://www.unihack.net/
+CATEGORIES:development,community
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:tas-tech-fest-2027@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20270317T220000Z
+DTEND:20270318T070000Z
+SUMMARY:Tas Tech Fest 2027
+DESCRIPTION:TasICT's yearly industry day: a Tasmanian Government industry s
+ ummit\, talks from local tech companies\, a tech expo and networking with 
+ the people who hire in Tassie.\n\nRegistrations open soon\n\nhttps://www.t
+ asict.com.au/event/tas-tech-fest-2027/
+LOCATION:Hobart (venue to be announced)
+URL:https://www.tasict.com.au/event/tas-tech-fest-2027/
+CATEGORIES:community,careers
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:tasict-aisa-cyber-conference-2027@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20270818T230000Z
+DTEND:20270819T080000Z
+SUMMARY:TasICT-AISA Cyber Conference 2027
+DESCRIPTION:Tasmania's biggest cyber security conference: the latest threat
+ s and defences from people on the front line\, plus local ICT businesses a
+ nd vendors to meet.\n\nRegistrations open in June 2027\n\nhttps://www.tasi
+ ct.com.au/event/2027-tasict-aisa-cyber-conference/
+LOCATION:Hobart (venue to be announced)
+URL:https://www.tasict.com.au/event/2027-tasict-aisa-cyber-conference/
 CATEGORIES:cyber,community
 STATUS:CONFIRMED
 TRANSP:OPAQUE

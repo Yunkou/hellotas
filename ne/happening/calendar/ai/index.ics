@@ -3,31 +3,30 @@ VERSION:2.0
 PRODID:-//Tasmania Welcome//Happening ne//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:तस्मानियामा स्वागत: ICT क
- ार्यक्रमहरू · AI
+X-WR-CALNAME:ICT Futures in Tasmania: ICT कार्यक्रमहर
+ ू · AI
 X-WR-CALDESC:तस्मानिया र अनलाइनमा व
  िद्यार्थीका लागि आगामी ICT का
- र्यक्रमहरू\, तस्मानियामा स्
- वागतबाट।
+ र्यक्रमहरू\, ICT Futures in Tasmania बाट।
 X-WR-TIMEZONE:Australia/Hobart
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ai-in-your-job-search-webinar@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20261029T010000Z
 DTEND:20261029T020000Z
 SUMMARY:जागिर खोजीमा AI को नैतिक र 
  प्रभावकारी प्रयोग
-DESCRIPTION:आफ्नै शैली नगुमाई बायोड
- ाटा\, कभर लेटर र अन्तर्वार्त
- ा तयारीमा जेनेरेटिभ AI कसरी प
- ्रयोग गर्ने\, र कहाँ सावधान र
- हने भन्ने व्यावहारिक सत्र। 
- प्रत्यक्ष प्रश्नोत्तर पनि 
- हुन्छ।\n\nनिःशुल्क\n\nhttps://www.jobsandskill
- smonth.gov.au/events/ethical-and-effective-ai-use-your-job-search-practica
- l-session-job-search-career-change
+DESCRIPTION:आफ्नै शैली नगुमाई रेजुम
+ े\, कभर लेटर र अन्तर्वार्ता त
+ यारीमा जेनेरेटिभ AI कसरी प्र
+ योग गर्ने\, र कहाँ सावधान रहन
+ े भन्ने व्यावहारिक सत्र। प्
+ रत्यक्ष प्रश्नोत्तर पनि हु
+ न्छ।\n\nनिःशुल्क\n\nhttps://www.jobsandskillsmonth
+ .gov.au/events/ethical-and-effective-ai-use-your-job-search-practical-sess
+ ion-job-search-career-change
 LOCATION:अनलाइन
 URL:https://www.jobsandskillsmonth.gov.au/events/ethical-and-effective-ai-u
  se-your-job-search-practical-session-job-search-career-change
@@ -37,7 +36,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:telstra-iot-fest-2026@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261204
 SUMMARY:Telstra IoT Fest 2026 ह्याकाथन
@@ -47,9 +46,9 @@ DESCRIPTION:Telstra र Cisco को IoT ह्याकाथन: बढ
  नमा बदल्छन्\, र छनोट भएका टोल
  ीले $6\,000 पुरस्कार कोषका लागि 
  मेलबर्नमा प्रस्तुति दिन्छन
- ्। UTAS ले पनि टोली पठाउँदैछ।\n\n
- सहभागिता निःशुल्क\n\nhttps://telstra.brigh
- tidea.com/TIF2026
+ ्। UTAS पनि यसमा संलग्न छ।\n\nसहभ
+ ागिता निःशुल्क\n\nhttps://telstra.brightidea.com
+ /TIF2026
 LOCATION:अनलाइन निर्माण · फाइनल मे
  लबर्नमा Telstra\, 242 Exhibition Street
 URL:https://telstra.brightidea.com/TIF2026
@@ -58,36 +57,13 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:gdg-hobart-devfest-2026@hellotas
-DTSTAMP:20261119T070619Z
-DTSTART:20261119T061500Z
-DTEND:20261119T074500Z
-SUMMARY:GDG Hobart DevFest 2026: AI-संचालित विकास 
- र डिजिटल एनालिटिक्स
-DESCRIPTION:Android Studio मा Gemini सँग प्रत्यक्
- ष अभ्यास (Bilue का Kartik Arora)\, त्यसपछि
-  Google Analytics र Play Console को डेटालाई Looker Stu
- dio ड्यासबोर्डमा बदल्ने (MyState क
- ी Cynthia Wilanda)।\n\nनिःशुल्क · सीमित स
- िट\, RSVP आवश्यक\n\nhttps://gdg.community.dev/events/detai
- ls/google-gdg-hobart-presents-devfest-2026-explore-ai-powered-development-
- amp-digital-analytics/
-LOCATION:कोठा 132\, Centenary Building\, UTAS स्यान्ड
- ी बे
-URL:https://gdg.community.dev/events/details/google-gdg-hobart-presents-dev
- fest-2026-explore-ai-powered-development-amp-digital-analytics/
-CATEGORIES:ai,development,data
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:aisa-webinar-attackers-use-ai@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20261125T010000Z
 DTEND:20261125T020000Z
 SUMMARY:AISA वेबिनार: आक्रमणकारीले AI
-  प्रयोग गर्दा — रक्षकहरूले क
- सरी जवाफ दिने
+  प्रयोग गर्दा रक्षकहरूले कस
+ री जवाफ दिने
 DESCRIPTION:SentinelOne का Brett Williams ले आपराधिक 
  समूहहरूले आक्रमणका हरेक चर
  णमा AI कसरी प्रयोग गर्छन् र नव
@@ -103,17 +79,42 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:acs-how-ai-is-changing-data-management@hellotas
+DTSTAMP:20261214T035446Z
+DTSTART:20270209T070000Z
+DTEND:20270209T080000Z
+SUMMARY:AI ले डेटा व्यवस्थापन कसरी 
+ बदलिरहेको छ
+DESCRIPTION:संस्थाहरूले डेटा व्यवस
+ ्थापन\, सुशासन र प्रयोग गर्न
+ े तरिका AI ले कसरी बदलिरहेको छ
+ : डेटाको गुणस्तर स्वचालित गर
+ ्नेदेखि विश्वास\, गोपनीयता र
+  सुशासनका नयाँ प्रश्नसम्म।\n
+ \nACS सदस्यलाई निःशुल्क · गैरसद
+ स्यलाई $15\n\nhttps://www.acs.org.au/cpd-education/event-detai
+ l.html?eventId=701Om00000uvao7IAA
+LOCATION:अनलाइन
+URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
+ 00uvao7IAA
+CATEGORIES:ai,careers,data
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:acs-industry-insights-beyond-ai-hype-building@hellotas
-DTSTAMP:20261119T070619Z
+DTSTAMP:20261214T035446Z
 DTSTART:20270225T063000Z
 DTEND:20270225T073000Z
-SUMMARY:Industry Insights: Beyond the AI Hype - Building the AI-ready enter
- prise
-DESCRIPTION:Join us for the first edition of the 2027 Industry Insights ser
- ies featuring a captivating fireside chat with Richard Kendall\, Chief Dat
- a & AI Officer of AGL.\n\nFree for ACS members · $25 for non-members\n\nh
- ttps://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om00000sj
- 2IEIAY
+SUMMARY:Industry Insights: AI को हल्लाभन्दा पर\
+ , AI का लागि तयार संस्था बनाउँ
+ दै
+DESCRIPTION:2027 को Industry Insights शृङ्खलाको प
+ हिलो कार्यक्रम: AGL का Chief Data & AI Offic
+ er Richard Kendall सँग अनौपचारिक कुराक
+ ानी।\n\nACS सदस्यलाई निःशुल्क · 
+ गैरसदस्यलाई $25\n\nhttps://www.acs.org.au/cpd-educat
+ ion/event-detail.html?eventId=701Om00000sj2IEIAY
 LOCATION:अनलाइन
 URL:https://www.acs.org.au/cpd-education/event-detail.html?eventId=701Om000
  00sj2IEIAY
